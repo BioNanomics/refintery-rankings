@@ -92,11 +92,11 @@
     },
     {
       "source": "assets/logos/team-1720.png",
-      "sourceSha256": "439e41560078066aeb029f336783909e4a7030e560e9cfa77119c7d8673023da",
+      "sourceSha256": "55c7dd7349f7a3d738fb1fc413199c36d2d1e6b34e67877224b3450d1e6b3f69",
       "file": "assets/display/team-1720.webp",
-      "sha256": "b717120e02f2cec22cefd2d1843e21ad6174ab1c5c94499225d0599802ab1a64",
-      "width": 40,
-      "height": 40
+      "sha256": "b56a749c956208a33595bcb5a77ab458c4bb871f061c4e99d6ec18b3dbda3822",
+      "width": 320,
+      "height": 65
     },
     {
       "source": "assets/logos/team-22331.svg",
