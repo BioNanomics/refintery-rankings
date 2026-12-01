@@ -26,6 +26,25 @@
       ]
     },
     {
+      "team_number": 1720,
+      "team_name": "PhyXTGears",
+      "school_or_organization": "East Central Indiana Robotics (community team)",
+      "school_url": "https://phyxtgears.org/",
+      "city": "Matthews",
+      "state": "IN",
+      "scope_group": "northeast_indiana",
+      "affiliation_type": "community",
+      "affiliation_notes": "Community team with no single exclusive high-school affiliation.",
+      "first_team_url": "https://frc-events.firstinspires.org/2026/team/1720",
+      "first_history_url": "https://frc-events.firstinspires.org/team/1720",
+      "statbotics_url": "https://www.statbotics.io/team/1720/2026",
+      "affiliation_source_urls": [
+        "https://frc-events.firstinspires.org/2026/team/1720",
+        "https://phyxtgears.org/",
+        "https://phyxtgears.org/2026/05/15/local-robotics-team-celebrates-20th-season-with-world-championship-appearance/"
+      ]
+    },
+    {
       "team_number": 9119,
       "team_name": "Iron Legends",
       "school_or_organization": "North Side High School",

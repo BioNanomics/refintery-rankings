@@ -17,6 +17,33 @@
     },
     {
       "program": "frc",
+      "number": 1720,
+      "kind": "school",
+      "file": null,
+      "sourceUrl": null,
+      "pageUrl": "https://phyxtgears.org/",
+      "label": "East Central Indiana Robotics",
+      "status": "no-school",
+      "note": "Community team, not a single-school team; no school logo assigned. The robotics team logo identifies this organization.",
+      "retrievedDate": "2026-10-22"
+    },
+    {
+      "program": "frc",
+      "number": 1720,
+      "kind": "team",
+      "file": "assets/logos/team-1720.png",
+      "sourceUrl": "https://frc-events.firstinspires.org/2026/team/1720#teamAvatar",
+      "pageUrl": "https://frc-events.firstinspires.org/2026/team/1720",
+      "label": "PhyXTGears logo",
+      "status": "verified",
+      "note": "Unmodified 40×40 team avatar embedded as PNG data in the official FIRST 2026 team profile. Suitable for small on-screen marks; not a high-resolution print master.",
+      "sha256": "439e41560078066aeb029f336783909e4a7030e560e9cfa77119c7d8673023da",
+      "retrievedDate": "2026-10-22",
+      "width": 40,
+      "height": 40
+    },
+    {
+      "program": "frc",
       "number": 4982,
       "kind": "school",
       "file": "assets/logos/school-4982.png",

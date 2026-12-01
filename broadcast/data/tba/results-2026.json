@@ -161,6 +161,157 @@
       ]
     },
     {
+      "teamNumber": 1720,
+      "tbaUrl": "https://www.thebluealliance.com/team/1720/2026",
+      "responseSha256": "2cedbd03ee24acfade3eb3ca989860cf7cc648c0d519d4527c840fdb54c02694",
+      "responseBytes": 683873,
+      "officialRecord": {
+        "wins": 31,
+        "losses": 24,
+        "ties": 0
+      },
+      "district": {
+        "key": "2026fin",
+        "rank": 11,
+        "points": 189,
+        "teamCount": 68
+      },
+      "events": [
+        {
+          "key": "2026incol",
+          "name": "FIN District Columbus Event",
+          "shortName": "Columbus",
+          "type": "district",
+          "startDate": "2026-03-20",
+          "endDate": "2026-03-22",
+          "week": 3,
+          "qualRank": 10,
+          "qualRecord": "8-7-0",
+          "awards": [
+            "Creativity Award sponsored by Rockwell Automation"
+          ],
+          "playoff": {
+            "role": "1st Pick",
+            "alliance": 3,
+            "result": "Eliminated in playoff round 3",
+            "sourceText": "They competed in the playoffs as the 1st Pick of Alliance 3 and were eliminated in the Double Elimination Bracket (Round 3)."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026incol"
+        },
+        {
+          "key": "2026inwas",
+          "name": "FIN District Washington Event",
+          "shortName": "Washington",
+          "type": "district",
+          "startDate": "2026-04-02",
+          "endDate": "2026-04-04",
+          "week": 5,
+          "qualRank": 9,
+          "qualRecord": "7-7-0",
+          "awards": [
+            "Innovation in Control Award sponsored by nVent"
+          ],
+          "playoff": {
+            "role": "Captain",
+            "alliance": 6,
+            "result": "Eliminated in playoff round 2",
+            "sourceText": "They competed in the playoffs as the Captain of Alliance 6 and were eliminated in the Double Elimination Bracket (Round 2)."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026inwas"
+        },
+        {
+          "key": "2026incmp",
+          "name": "FIRST Indiana State Championship",
+          "shortName": "Indiana State Championship",
+          "type": "district_championship",
+          "startDate": "2026-04-17",
+          "endDate": "2026-04-19",
+          "week": 7,
+          "qualRank": 8,
+          "qualRecord": "9-7-0",
+          "awards": [],
+          "playoff": {
+            "role": "Captain",
+            "alliance": 6,
+            "result": "Eliminated in playoff round 5",
+            "sourceText": "They competed in the playoffs as the Captain of Alliance 6 and were eliminated in the Double Elimination Bracket (Round 5)."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026incmp"
+        },
+        {
+          "key": "2026dal",
+          "name": "FIRST Championship · Daly Division",
+          "shortName": "World Championship (Daly)",
+          "type": "championship_division",
+          "startDate": "2026-04-29",
+          "endDate": "2026-05-02",
+          "week": null,
+          "qualRank": 23,
+          "qualRecord": "7-3-0",
+          "awards": [],
+          "playoff": null,
+          "tbaUrl": "https://www.thebluealliance.com/event/2026dal"
+        },
+        {
+          "key": "2026kylou",
+          "name": "RiverBOaT Rumble",
+          "shortName": "RiverBOaT Rumble",
+          "type": "offseason",
+          "startDate": "2026-07-10",
+          "endDate": "2026-07-11",
+          "week": null,
+          "qualRank": 1,
+          "qualRecord": "11-3-0",
+          "awards": [],
+          "playoff": {
+            "role": "Captain",
+            "alliance": 1,
+            "result": "Eliminated in playoff round 2",
+            "sourceText": "They competed in the playoffs as the Captain of Alliance 1 and were eliminated in the Double Elimination Bracket (Round 2)."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026kylou"
+        },
+        {
+          "key": "2026iri",
+          "name": "Indiana Robotics Invitational",
+          "shortName": "Indiana Robotics Invitational",
+          "type": "offseason",
+          "startDate": "2026-07-16",
+          "endDate": "2026-07-18",
+          "week": null,
+          "qualRank": 8,
+          "qualRecord": "7-4-0",
+          "awards": [],
+          "playoff": {
+            "role": "Captain",
+            "alliance": 7,
+            "result": "Eliminated in playoff round 2",
+            "sourceText": "They competed in the playoffs as the Captain of Alliance 7 and were eliminated in the Double Elimination Bracket (Round 2)."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026iri"
+        },
+        {
+          "key": "2026inbbb",
+          "name": "Boiler Bot Battle",
+          "shortName": "Boiler Bot Battle",
+          "type": "offseason",
+          "startDate": "2026-10-23",
+          "endDate": "2026-10-24",
+          "week": null,
+          "qualRank": 1,
+          "qualRecord": "11-0-0",
+          "awards": [],
+          "playoff": {
+            "role": "Captain",
+            "alliance": 1,
+            "result": "Won event",
+            "sourceText": "They competed in the playoffs as the Captain of Alliance 1 and won the event."
+          },
+          "tbaUrl": "https://www.thebluealliance.com/event/2026inbbb"
+        }
+      ]
+    },
+    {
       "teamNumber": 9119,
       "tbaUrl": "https://www.thebluealliance.com/team/9119/2026",
       "responseSha256": "3a8c03c613183106531c91c8baf3313b5b0c2090235972d06869dce53f72eb86",

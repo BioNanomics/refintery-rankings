@@ -263,6 +263,197 @@
       ]
     },
     {
+      "team_number": 1720,
+      "team_name": "PhyXTGears",
+      "school_or_organization": "East Central Indiana Robotics (community team)",
+      "school_url": "https://phyxtgears.org/",
+      "city": "Matthews",
+      "state": "IN",
+      "scope_group": "northeast_indiana",
+      "affiliation_type": "community",
+      "affiliation_notes": "Community team with no single exclusive high-school affiliation.",
+      "first_team_url": "https://frc-events.firstinspires.org/2026/team/1720",
+      "first_history_url": "https://frc-events.firstinspires.org/team/1720",
+      "statbotics_url": "https://www.statbotics.io/team/1720/2026",
+      "affiliation_source_urls": [
+        "https://frc-events.firstinspires.org/2026/team/1720",
+        "https://phyxtgears.org/",
+        "https://phyxtgears.org/2026/05/15/local-robotics-team-celebrates-20th-season-with-world-championship-appearance/"
+      ],
+      "rankings": {
+        "season": 2026,
+        "source_url": "https://storage.googleapis.com/site_v1/team_years/2026",
+        "snapshot_last_modified_utc": "2026-06-12T02:51:19Z",
+        "epa_mean": 118.52,
+        "epa_standard_deviation": 22.26,
+        "state_rank": 13,
+        "state_team_count": 68,
+        "world_rank": 440,
+        "world_team_count": 3724,
+        "source_artifact": "artifacts/statbotics/snapshots/2026-10-22T04-29-18-072314Z_0059dfe792a0/team-years-2026-subset.json"
+      },
+      "season_history": {
+        "team_number": 1720,
+        "source_url": "https://frc-events.firstinspires.org/team/1720",
+        "resolved_url": "https://frc-events.firstinspires.org/team/1720",
+        "retrieved_at_utc": "2026-10-22T04:30:15.809910+00:00",
+        "response_sha256": "91f26d6145426933c4244e92e4caccb8d4b75842ac4bf389a57e1283798f5416",
+        "response_bytes": 78787,
+        "response_last_modified": null,
+        "official_rookie_year": 2006,
+        "source_headline_seasons_competed": 22,
+        "all_listed_seasons": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026,
+          2027
+        ],
+        "recorded_seasons_through_cutoff": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "recorded_season_count": 21,
+        "first_recorded_season": 2006,
+        "excluded_future_seasons": [
+          2027
+        ],
+        "seasons_explicitly_registered_without_competition": [],
+        "count_definition": "Season entries in FIRST history through the cutoff, including registered seasons without competition; not a count of seasons with matches."
+      },
+      "leadership": {
+        "team_number": 1720,
+        "adults": [
+          {
+            "name": "Shawn VanNess",
+            "role": "Team president",
+            "evidence_date": "2026-05-15",
+            "date_precision": "day",
+            "source_urls": [
+              "https://phyxtgears.org/2026/05/15/local-robotics-team-celebrates-20th-season-with-world-championship-appearance/"
+            ],
+            "evidence_status": "verified_dated",
+            "notes": "Official team season report names the president. Publication date is May 15, 2026; the page also displays a May 23 update."
+          },
+          {
+            "name": "Mike Koch",
+            "role": "Mechanical mentor and co-founder",
+            "evidence_date": "2026-05-15",
+            "date_precision": "day",
+            "source_urls": [
+              "https://phyxtgears.org/2026/05/15/local-robotics-team-celebrates-20th-season-with-world-championship-appearance/"
+            ],
+            "evidence_status": "verified_dated",
+            "notes": "Official team report supplies these roles; it does not identify him as head coach."
+          }
+        ],
+        "students": [],
+        "other_representatives": [],
+        "gaps": [
+          "Student team captain not verified.",
+          "A separately designated head coach is not established by the cited team report."
+        ]
+      },
+      "geography": {
+        "team_number": 1720,
+        "team_name": "PhyXTGears",
+        "school_or_organization": "East Central Indiana Robotics (community team)",
+        "city": "Matthews",
+        "state": "IN",
+        "scope_group": "northeast_indiana",
+        "location_id": "matthews_town",
+        "distance_miles": 51.391027,
+        "display_distance_miles": 51.4,
+        "within_radius": true,
+        "radius_margin_miles": 8.608973,
+        "within_two_miles_of_boundary": false,
+        "inclusion_basis": "town_screening",
+        "certainty_notes": "Included on town-based screening. The point is Matthews town, not a school or a confirmed team workshop. The approximately 8.6-mile margin is not a bound on workshop-location uncertainty.",
+        "affiliation_source_urls": [
+          "https://frc-events.firstinspires.org/2026/team/1720",
+          "https://phyxtgears.org/",
+          "https://townofmatthews.com/phyxtgears-robotics-team-1720/"
+        ],
+        "location": {
+          "location_id": "matthews_town",
+          "name": "Matthews town, Indiana",
+          "reference_type": "town_representative_point",
+          "address": null,
+          "address_source_url": null,
+          "source_accessed_date": "2026-10-22",
+          "coordinates": {
+            "latitude": 40.3874569,
+            "longitude": -85.4977783
+          },
+          "coordinate_method": "U.S. Census TIGERweb incorporated-place internal point",
+          "coordinate_source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_incplace_in.html",
+          "coordinate_evidence": {
+            "dataset": "State of Indiana Incorporated Places - Current/ACS26",
+            "data_as_of": "2026-01-01",
+            "GEOID": "1847592",
+            "NAME": "Matthews town",
+            "INTPTLAT": "+40.3874569",
+            "INTPTLON": "-085.4977783",
+            "CENTLAT": "+40.3874569",
+            "CENTLON": "-085.4977783"
+          },
+          "precision_note": "Town-based screening only. The municipal team page establishes Matthews as the team location but supplies a PO box; no physical team workshop was geocoded.",
+          "team_location_source_url": "https://townofmatthews.com/phyxtgears-robotics-team-1720/",
+          "source_urls": [
+            "https://townofmatthews.com/phyxtgears-robotics-team-1720/",
+            "https://phyxtgears.org/",
+            "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_incplace_in.html"
+          ]
+        }
+      },
+      "source_ids": [
+        "S-195d71a549",
+        "S-661b1d60f2",
+        "S-6befec500f",
+        "S-6ee167d98e",
+        "S-77fdc41cf1",
+        "S-842f7dd4f1",
+        "S-dee2520c50",
+        "S-f0abf80e10"
+      ]
+    },
+    {
       "team_number": 9119,
       "team_name": "Iron Legends",
       "school_or_organization": "North Side High School",

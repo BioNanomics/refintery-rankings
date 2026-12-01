@@ -53,6 +53,84 @@
     },
     {
       "program": "FRC",
+      "number": 1720,
+      "teamName": "PhyXTGears",
+      "season": 2026,
+      "seasonLabel": "2026 REBUILT",
+      "status": "played",
+      "note": "Closest final-score match in the preserved 2026 official season. A different closest playoff is linked separately.",
+      "counts": {
+        "eligible": 55,
+        "playoff": 9
+      },
+      "sourceUrl": "https://frc-events.firstinspires.org/2026/team/1720",
+      "main": {
+        "id": "2026incol_qm24",
+        "eventName": "FIN District Columbus Event",
+        "eventCode": "INCOL",
+        "eventStartDate": "2026-03-20",
+        "eventEndDate": "2026-03-22",
+        "dateLabel": "2026-03-20–2026-03-22 (event dates)",
+        "playedDate": null,
+        "phase": "Qualification",
+        "matchLabel": "Qualification 24",
+        "matchNumber": 24,
+        "redTeams": [
+          3559,
+          45,
+          1720
+        ],
+        "blueTeams": [
+          4982,
+          1018,
+          9431
+        ],
+        "redScore": 108,
+        "blueScore": 105,
+        "margin": 3,
+        "teamAlliance": "Red",
+        "outcome": "Win",
+        "officialUrl": "https://frc-events.firstinspires.org/2026/INCOL/qualifications/24",
+        "videoUrl": "https://www.youtube.com/watch?v=olAjzlBnZuU",
+        "videoTitle": "Quals 24 | 2026 FIN Columbus FRC",
+        "videoPublisher": "FIRSTINRobotics",
+        "videoEvidence": "YouTube embed linked from exact TBA match result page"
+      },
+      "playoff": {
+        "id": "2026inwas_sf6m1",
+        "eventName": "FIN District Washington Event presented by Toyota IN & VU CARA",
+        "eventCode": "INWAS",
+        "eventStartDate": "2026-04-02",
+        "eventEndDate": "2026-04-04",
+        "dateLabel": "2026-04-02–2026-04-04 (event dates)",
+        "playedDate": null,
+        "phase": "Playoff",
+        "matchLabel": "Match 6 (R2)",
+        "matchNumber": 6,
+        "redTeams": [
+          9554,
+          7617,
+          1747
+        ],
+        "blueTeams": [
+          8742,
+          1720,
+          4485
+        ],
+        "redScore": 160,
+        "blueScore": 143,
+        "margin": 17,
+        "teamAlliance": "Blue",
+        "outcome": "Loss",
+        "officialUrl": "https://frc-events.firstinspires.org/2026/INWAS/playoffs/6",
+        "videoUrl": "https://www.youtube.com/watch?v=RENYGmhndg8",
+        "videoTitle": "Playoffs 6 | 2026 FIN Washington FRC",
+        "videoPublisher": "FIRSTINRobotics",
+        "videoEvidence": "YouTube embed linked from exact TBA match result page"
+      }
+    },
+    {
+      "program": "FRC",
       "number": 9119,
       "teamName": "Iron Legends",
       "season": 2026,
