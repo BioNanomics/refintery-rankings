@@ -408,18 +408,19 @@ def fast_facts(result):
 def write_index(result, dnf):
     s = result["seasonSummary"]
     ftc_count = len(result["ftc"]["teams"]) + len(result["ftc"]["newTeams"])
-    stats = [(s["teams"], "FRC teams"), (s["eventTitles"], "Event titles in 2026"), (len(s["worldsTeams"]), "World Championship teams"), (s["awards"], "Judged awards"), (ftc_count, "FTC teams to follow")]
+    stats = [(s["teams"], "Northeast Indiana FRC teams"), (s["eventTitles"], "Event titles in 2026"), (len(s["worldsTeams"]), "World Championship teams"), (s["awards"], "Judged awards"), (ftc_count, "FTC teams to follow")]
     today = result["calendar"]["retrievedDate"]
     fill = {
         "stats": "".join(f'<div><dt>{e(label)}</dt><dd data-count="{value}">{value}</dd></div>' for value, label in stats),
         "updated": f"Final 2026 results · updated {short(s['updated'])}",
+        "region": f"Every team from the {len(result['scope']['counties'])} counties of Northeast Indiana: {e(', '.join(result['scope']['counties'][:-1]))} and {e(result['scope']['counties'][-1])}.",
         "standings": standings_rows(result),
         "standings-source": f"Records, events and awards: {e(s['resultsSource'])}. Ratings: {e(s['ratingsSource'])}. District rank is among {result['standings'][0]['district']['teamCount']} Indiana teams.",
         "highlights": highlights(result), "gallery": gallery(result), "ftc": ftc_cards(result), "calendar": calendar(result, today),
         "dnf-count": f'<strong data-count="{len(dnf["schools"])}">{len(dnf["schools"])}</strong><span>schools without a team</span>',
         "podcast": podcast()[0], "podcast-title": e(podcast()[1]["title"]), "podcast-tagline": e(podcast()[1]["tagline"]),
         "dnf": dnf_list(dnf), "news": news(result), "newsmore": news(result, more=True), "latest": latest(result), "headlines": headline_cards(result), "honors-guide": honors_guide(result), "fastfacts": fast_facts(result),
-        "og-description": e(f"{s['teams']} FRC teams, {s['eventTitles']} event titles, {len(s['worldsTeams'])} World Championship teams. Records, results and stories from The REFINERY region."),
+        "og-description": e(f"{s['teams']} FRC teams, {s['eventTitles']} event titles, {len(s['worldsTeams'])} World Championship teams. Records, results and stories from Northeast Indiana."),
     }
     page = (HERE / "templates/index.html").read_text(encoding="utf-8")
     for name, html in fill.items():
@@ -451,7 +452,7 @@ def page_shell(title, description, image, url, body, json_ld):
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../../assets/refinery-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../styles.css?v=20261123-honors">
+  <link rel="stylesheet" href="../../styles.css?v=20261201-honors-region">
   <script src="../../upcoming.js" defer></script>
   <script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
 </head>

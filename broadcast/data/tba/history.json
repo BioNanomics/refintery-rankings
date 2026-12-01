@@ -736,6 +736,554 @@
       ]
     },
     {
+      "rookieYear": 2006,
+      "events": [
+        {
+          "year": 2027,
+          "eventKey": "2027inftw",
+          "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027insel",
+          "event": "FIN District Sellersburg Event",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026inbbb",
+          "event": "Boiler Bot Battle",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026kylou",
+          "event": "RiverBOaT Rumble",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026dal",
+          "event": "Daly Division",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026incmp",
+          "event": "FIRST Indiana State Championship",
+          "awards": []
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026inwas",
+          "event": "FIN District Washington Event presented by Toyota IN & VU CARA",
+          "awards": [
+            "Innovation in Control Award sponsored by nVent"
+          ]
+        },
+        {
+          "year": 2026,
+          "eventKey": "2026incol",
+          "event": "FIN District Columbus Event",
+          "awards": [
+            "Creativity Award sponsored by Rockwell Automation"
+          ]
+        },
+        {
+          "year": 2025,
+          "eventKey": "2025kylou",
+          "event": "RiverBOaT Rumble",
+          "awards": []
+        },
+        {
+          "year": 2025,
+          "eventKey": "2025inwas",
+          "event": "FIN District Washington Event presented by Toyota Indiana and Vincennes University",
+          "awards": [
+            "District Championship Dean's List Semi-Finalist (Emmalene J)",
+            "Industrial Design Award sponsored by General Motors"
+          ]
+        },
+        {
+          "year": 2025,
+          "eventKey": "2025inkok",
+          "event": "FIN District Kokomo Event",
+          "awards": [
+            "Excellence in Engineering Award"
+          ]
+        },
+        {
+          "year": 2024,
+          "eventKey": "2024inbbb",
+          "event": "Boiler Bot Battle",
+          "awards": []
+        },
+        {
+          "year": 2024,
+          "eventKey": "2024kylou",
+          "event": "RiverBOaT Rumble",
+          "awards": []
+        },
+        {
+          "year": 2024,
+          "eventKey": "2024incmp",
+          "event": "FIRST Indiana State Championship",
+          "awards": []
+        },
+        {
+          "year": 2024,
+          "eventKey": "2024ineva",
+          "event": "FIN District Washington Event presented by Toyota Indiana and Vincennes University",
+          "awards": [
+            "District Event Finalist",
+            "Gracious Professionalism Award"
+          ]
+        },
+        {
+          "year": 2024,
+          "eventKey": "2024incol",
+          "event": "FIN District Columbus Event",
+          "awards": [
+            "District Engineering Inspiration Award",
+            "District Championship Dean's List Semi-Finalist (Roman H)"
+          ]
+        },
+        {
+          "year": 2023,
+          "eventKey": "2023infor",
+          "event": "Fort Wayne Robotics Off-Season Tournament",
+          "awards": []
+        },
+        {
+          "year": 2023,
+          "eventKey": "2023ingre",
+          "event": "FIN District Greenwood Event",
+          "awards": []
+        },
+        {
+          "year": 2023,
+          "eventKey": "2023inwla",
+          "event": "FIN District Tippecanoe Event",
+          "awards": [
+            "Gracious Professionalism Award"
+          ]
+        },
+        {
+          "year": 2023,
+          "eventKey": "2023inpri",
+          "event": "FIN District Princeton Event presented by Toyota",
+          "awards": []
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022inra",
+          "event": "Indy Rage",
+          "awards": []
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022inbbb",
+          "event": "Boiler Bot Battle",
+          "awards": []
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022incmp",
+          "event": "FIRST Indiana State Championship",
+          "awards": [
+            "Judges' Award"
+          ]
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022incol",
+          "event": "FIN District Columbus Event presented by Toyota",
+          "awards": []
+        },
+        {
+          "year": 2022,
+          "eventKey": "2022inkok",
+          "event": "FIN District Kokomo Event presented by AndyMark",
+          "awards": [
+            "Gracious Professionalism Award"
+          ]
+        },
+        {
+          "year": 2021,
+          "eventKey": "2021infin",
+          "event": "FINite Recharge",
+          "awards": []
+        },
+        {
+          "year": 2021,
+          "eventKey": "2021ohram",
+          "event": "Rambotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2021,
+          "eventKey": "2021irhsm",
+          "event": "Samarium Group - INFINITE RECHARGE At Home Challenge",
+          "awards": []
+        },
+        {
+          "year": 2021,
+          "eventKey": "2021irhpm",
+          "event": "Promethium Group - INFINITE RECHARGE At Home Challenge",
+          "awards": []
+        },
+        {
+          "year": 2021,
+          "eventKey": "2021irhce",
+          "event": "INFINITE RECHARGE At Home Challenge Event",
+          "awards": []
+        },
+        {
+          "year": 2021,
+          "eventKey": "202121fin",
+          "event": "2021 Season Participation for FIN District Teams",
+          "awards": []
+        },
+        {
+          "year": 2020,
+          "eventKey": "2020incol",
+          "event": "* IN District Columbus Event (Cancelled)",
+          "awards": []
+        },
+        {
+          "year": 2020,
+          "eventKey": "2020inblo",
+          "event": "IN District Bloomington Event",
+          "awards": [
+            "District Event Winner",
+            "Excellence in Engineering Award sponsored by Delphi"
+          ]
+        },
+        {
+          "year": 2019,
+          "eventKey": "2019iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2019,
+          "eventKey": "2019arc",
+          "event": "Archimedes Division",
+          "awards": []
+        },
+        {
+          "year": 2019,
+          "eventKey": "2019incmp",
+          "event": "Indiana State Championship",
+          "awards": [
+            "Woodie Flowers Finalist Award (Mike Koch)",
+            "District Championship Finalist",
+            "Autonomous Award sponsored by Ford"
+          ]
+        },
+        {
+          "year": 2019,
+          "eventKey": "2019inwla",
+          "event": "IN District Tippecanoe Event",
+          "awards": [
+            "District Event Finalist"
+          ]
+        },
+        {
+          "year": 2019,
+          "eventKey": "2019inmis",
+          "event": "IN District St. Joseph Event",
+          "awards": []
+        },
+        {
+          "year": 2018,
+          "eventKey": "2018iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2018,
+          "eventKey": "2018tes",
+          "event": "Tesla Division",
+          "awards": [
+            "Championship Subdivision Finalist"
+          ]
+        },
+        {
+          "year": 2018,
+          "eventKey": "2018incmp",
+          "event": "Indiana State Championship",
+          "awards": [
+            "District Championship Finalist",
+            "Industrial Design Award sponsored by General Motors"
+          ]
+        },
+        {
+          "year": 2018,
+          "eventKey": "2018inwla",
+          "event": "IN District Tippecanoe Event",
+          "awards": [
+            "Industrial Design Award sponsored by General Motors"
+          ]
+        },
+        {
+          "year": 2018,
+          "eventKey": "2018inpla",
+          "event": "IN District Plainfield Event sponsored by Toyota",
+          "awards": []
+        },
+        {
+          "year": 2017,
+          "eventKey": "2017iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2017,
+          "eventKey": "2017cur",
+          "event": "Curie Division",
+          "awards": []
+        },
+        {
+          "year": 2017,
+          "eventKey": "2017incmp",
+          "event": "Indiana State Championship",
+          "awards": [
+            "District Championship Finalist",
+            "Innovation in Control Award sponsored by Rockwell Automation"
+          ]
+        },
+        {
+          "year": 2017,
+          "eventKey": "2017inpmh",
+          "event": "IN District - Perry Meridian Event",
+          "awards": [
+            "District Event Finalist",
+            "Innovation in Control Award sponsored by Rockwell Automation"
+          ]
+        },
+        {
+          "year": 2017,
+          "eventKey": "2017inmis",
+          "event": "IN District - St. Joseph Event",
+          "awards": [
+            "Excellence in Engineering Award sponsored by Delphi"
+          ]
+        },
+        {
+          "year": 2016,
+          "eventKey": "2016iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2016,
+          "eventKey": "2016incmp",
+          "event": "Indiana State Championship",
+          "awards": [
+            "Innovation in Control Award sponsored by Rockwell Automation"
+          ]
+        },
+        {
+          "year": 2016,
+          "eventKey": "2016inpmh",
+          "event": "IN District - Perry Meridian Event",
+          "awards": [
+            "Judges' Award"
+          ]
+        },
+        {
+          "year": 2016,
+          "eventKey": "2016inwch",
+          "event": "IN District - Walker Warren Event",
+          "awards": [
+            "District Event Winner",
+            "Judges' Award"
+          ]
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015ohri",
+          "event": "CORI Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015new",
+          "event": "Newton Division",
+          "awards": []
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015incmp",
+          "event": "Indiana FIRST District Championship",
+          "awards": [
+            "Creativity Award sponsored by Xerox"
+          ]
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015inkok",
+          "event": "IN District - Kokomo City of Firsts Event sponsored by AndyMark",
+          "awards": [
+            "Excellence in Engineering Award sponsored by Delphi"
+          ]
+        },
+        {
+          "year": 2015,
+          "eventKey": "2015inind",
+          "event": "IN District - Indianapolis Event",
+          "awards": []
+        },
+        {
+          "year": 2014,
+          "eventKey": "2014inwl",
+          "event": "Boilermaker Regional",
+          "awards": []
+        },
+        {
+          "year": 2013,
+          "eventKey": "2013inth",
+          "event": "Crossroads Regional",
+          "awards": []
+        },
+        {
+          "year": 2012,
+          "eventKey": "2012in",
+          "event": "Boilermaker Regional",
+          "awards": []
+        },
+        {
+          "year": 2011,
+          "eventKey": "2011iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2011,
+          "eventKey": "2011in",
+          "event": "Boilermaker Regional",
+          "awards": []
+        },
+        {
+          "year": 2010,
+          "eventKey": "2010iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2010,
+          "eventKey": "2010in",
+          "event": "Boilermaker Regional",
+          "awards": [
+            "Excellence in Design Award sponsored by Autodesk"
+          ]
+        },
+        {
+          "year": 2009,
+          "eventKey": "2009iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2009,
+          "eventKey": "2009in",
+          "event": "Boilermaker Regional",
+          "awards": [
+            "Autodesk Visualization Award"
+          ]
+        },
+        {
+          "year": 2008,
+          "eventKey": "2008iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2008,
+          "eventKey": "2008in",
+          "event": "Boilermaker Regional",
+          "awards": []
+        },
+        {
+          "year": 2007,
+          "eventKey": "2007iri",
+          "event": "Indiana Robotics Invitational",
+          "awards": []
+        },
+        {
+          "year": 2007,
+          "eventKey": "2007in",
+          "event": "Boilermaker Regional",
+          "awards": [
+            "Autodesk Visualization Award"
+          ]
+        },
+        {
+          "year": 2006,
+          "eventKey": "2006in",
+          "event": "Boilermaker Regional",
+          "awards": [
+            "Highest Rookie Seed Award"
+          ]
+        }
+      ],
+      "banners": [
+        {
+          "award": "Winner",
+          "event": "2020 Bloomington District"
+        },
+        {
+          "award": "Woodie Flowers Finalist Award",
+          "event": "2019 Indiana District Championship"
+        },
+        {
+          "award": "Winner",
+          "event": "2016 Walker Warren District"
+        }
+      ],
+      "teamNumber": 1720,
+      "tbaUrl": "https://www.thebluealliance.com/team/1720/history",
+      "responseSha256": "2606675a75d325faaf5a0f9956084dabda3713df5b3feb797df58d6123c8822a",
+      "responseBytes": 51405,
+      "eventWins": 2,
+      "awardCount": 37,
+      "seasonsPlayed": 21,
+      "registered": [
+        {
+          "year": 2027,
+          "eventKey": "2027inftw",
+          "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027insel",
+          "event": "FIN District Sellersburg Event",
+          "awards": []
+        }
+      ]
+    },
+    {
       "rookieYear": 2014,
       "events": [
         {

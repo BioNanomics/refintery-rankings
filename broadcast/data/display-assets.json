@@ -91,6 +91,14 @@
       "height": 239
     },
     {
+      "source": "assets/logos/team-1720.png",
+      "sourceSha256": "55c7dd7349f7a3d738fb1fc413199c36d2d1e6b34e67877224b3450d1e6b3f69",
+      "file": "assets/display/team-1720.webp",
+      "sha256": "b56a749c956208a33595bcb5a77ab458c4bb871f061c4e99d6ec18b3dbda3822",
+      "width": 320,
+      "height": 65
+    },
+    {
       "source": "assets/logos/team-22331.svg",
       "sourceSha256": "330f210a6103aaccd47afda622ae59d38c463f9b70a76e0269aeadbe4e34d864",
       "file": "assets/display/team-22331.webp",

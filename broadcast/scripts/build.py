@@ -279,7 +279,7 @@ def main():
                  "image": "assets/refinery-shop.jpeg", "logo": "assets/refinery-logo.svg"},
         "edition": {"season": 2026, "label": "2026 FRC", "researchDate": load(HERE / "data/tba/results-2026.json")["retrievedDate"], "rankingsDate": "2026-06-12",
                     "note": "The 2026 Top 10 is ordered by official FIRST Indiana district points, as reported by The Blue Alliance. Statbotics EPA appears alongside as a model rating; it does not set the order."},
-        "scope": {"label": "The REFINERY region · 12 counties", "counties": editorial["counties"],
+        "scope": {"label": "Northeast Indiana · 12 counties", "counties": editorial["counties"],
                   "cohortCount": len(regional), "note": editorial["scope_recommendation"]},
         "formatExplainer": {"headline": "Two formats. The same team spirit.",
                             "analogy": "School football and baseball use enrollment-based classes. FTC and FRC describe different robotics competition formats instead. FIRST programs are chosen by schools and community teams; they are not assigned by school enrollment.",
@@ -323,7 +323,7 @@ def main():
              "## Graphics", "", "Open the [Top 10 display](top10.html) and use Save PNG for a current 1920 × 1080 graphic of any team. Live overlays and data feeds for graphics operators are listed at [feeds/](feeds/).", "",
              "## Suggested opening", "", '“You know the football rankings. Here is another local team sport to follow: robotics. These students build the machine, write its code, scout the opposition, and work with other schools on the field. Our regional FRC Top 10 follows the official Indiana district points. Behind every number is a team and a story.”', "",
              "## Explain the divisions", "", result["formatExplainer"]["analogy"], "", result["formatExplainer"]["ftc"], "", result["formatExplainer"]["frc"], "", result["formatExplainer"]["note"], "",
-             "## Ranking and source line", "", "**2026 FRC · FIRST Indiana district points via The Blue Alliance.** Local ranks are computed within the " + str(len(result["standings"])) + " teams in The REFINERY's 12-county region found in the official FIRST Indiana district roster. Hometowns establish the county reference; workshops and student residences were not surveyed. The list is not a voted poll.", "",
+             "## Ranking and source line", "", "**2026 FRC · FIRST Indiana district points via The Blue Alliance.** Local ranks are computed within the 13 teams in The REFINERY's 12-county region found in the official FIRST Indiana district roster. Hometowns establish the county reference; workshops and student residences were not surveyed. The list is not a voted poll.", "",
              "Statbotics EPA appears as a secondary model rating (June 12, 2026 snapshot). It is a modeled scoring contribution, not a record of wins, and is least reliable early in a season. FTC OPR is separate. Identify historical or undated leadership evidence accurately.", "",
              "## Coming up: the 2026–27 coverage plan", ""]
     preview = result["seasonPreview"]

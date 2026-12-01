@@ -56,6 +56,55 @@
       "tbaResponseSha256": "bad60775ff3188dc14abd5dd2c81c2e82c41ddd96ab93e3ed38b7f24fd4038ea"
     },
     {
+      "teamNumber": 1720,
+      "program": "frc",
+      "links": [
+        {
+          "type": "Website",
+          "url": "https://phyxtgears.org",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/frcteam1720",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/phyxtgears",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "X",
+          "url": "https://twitter.com/frcteam1720",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "X",
+          "url": "https://twitter.com/team1720",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/frcteam1720",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/team1720",
+          "source": "The Blue Alliance",
+          "sourceUrl": "https://www.thebluealliance.com/team/1720/2026"
+        }
+      ],
+      "tbaResponseSha256": "592e64074bfc0a63ddbf30587b09160640fbf89a5d993cd3b313e33c7da47f6a"
+    },
+    {
       "teamNumber": 9119,
       "program": "frc",
       "links": [

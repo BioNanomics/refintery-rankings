@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-latin-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261123-honors">
+  <link rel="stylesheet" href="styles.css?v=20261201-honors-region">
   <script src="app.js?v=20261111-podcast" defer></script>
 </head>
 <body>
@@ -53,6 +53,7 @@
       <div class="wrap hero-content">
         <h1 id="hero-title"><span><span>The only sport</span></span><span><span>where every kid</span></span><span><span>can go pro.</span></span></h1>
         <p class="hero-lede">Northeast Indiana high school robotics.</p>
+        <p class="hero-region"><!--@region--></p>
         <div class="hero-actions">
           <a class="button button-primary" href="#standings">See the standings</a>
           <a class="button button-ghost" href="top10.html">Top 10 · Big screen</a>
@@ -89,10 +90,10 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="kicker">2026 FRC season · final</p>
-            <h2 id="standings-title">Standings</h2>
+            <p class="kicker">Northeast Indiana · 2026 FRC season · final</p>
+            <h2 id="standings-title">Northeast Indiana standings</h2>
             <p class="updated" id="standings-updated"><!--@updated--></p>
-            <p class="section-lede">Every Northeast Indiana team in the <i>FIRST</i> Robotics Competition. Tap a team for its season, awards, closest game and coverage.</p>
+            <p class="section-lede">Every <i>FIRST</i> Robotics Competition team from the 12 counties of Northeast Indiana. Tap a team for its season, awards, closest game and coverage.</p>
           </div>
           <div class="segmented" role="group" aria-label="Sort teams by">
             <button type="button" data-sort="district" aria-pressed="true">District standings</button>
@@ -121,7 +122,7 @@
           <div>
             <p class="kicker"><i>FIRST</i> Tech Challenge</p>
             <h2 id="ftc-title">FTC teams to follow</h2>
-            <p class="section-lede">FTC uses smaller robots and a separate game. Its ratings (OPR) aren’t comparable to FRC’s EPA.</p>
+            <p class="section-lede">FTC teams from Northeast Indiana and just over the Ohio line. FTC uses smaller robots and a separate game. Its ratings (OPR) aren’t comparable to FRC’s EPA.</p>
           </div>
         </div>
         <div class="card-grid" id="ftc-grid"><!--@ftc--></div>
