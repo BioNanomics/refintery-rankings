@@ -89,7 +89,7 @@
   function renderStats() {
     const s = state.data.seasonSummary;
     const ftcCount = state.data.ftc.teams.length + state.data.ftc.newTeams.length;
-    const stats = [[s.teams, 'FRC teams'], [s.eventTitles, 'Event titles in 2026'], [s.worldsTeams.length, 'World Championship teams'], [s.awards, 'Judged awards'], [ftcCount, 'FTC teams to follow']];
+    const stats = [[s.teams, 'Northeast Indiana FRC teams'], [s.eventTitles, 'Event titles in 2026'], [s.worldsTeams.length, 'World Championship teams'], [s.awards, 'Judged awards'], [ftcCount, 'FTC teams to follow']];
     $('stat-bar').innerHTML = stats.map(([value, label]) => `<div><dt>${esc(label)}</dt><dd data-count="${Number(value)}">${esc(num(value))}</dd></div>`).join('');
   }
 

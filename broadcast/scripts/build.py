@@ -287,7 +287,7 @@ def main():
                  "image": "assets/refinery-shop.jpeg", "logo": "assets/refinery-logo.svg"},
         "edition": {"season": 2026, "label": "2026 FRC", "researchDate": load(HERE / "data/tba/results-2026.json")["retrievedDate"], "rankingsDate": "2026-06-12",
                     "note": "The 2026 Top 10 is ordered by official FIRST Indiana district points, as reported by The Blue Alliance. Statbotics EPA appears alongside as a model rating; it does not set the order."},
-        "scope": {"label": "The REFINERY region · 12 counties", "counties": editorial["counties"],
+        "scope": {"label": "Northeast Indiana · 12 counties", "counties": editorial["counties"],
                   "cohortCount": len(regional), "note": editorial["scope_recommendation"]},
         "formatExplainer": {"headline": "Two formats. The same team spirit.",
                             "analogy": "School football and baseball use enrollment-based classes. FTC and FRC describe different robotics competition formats instead. FIRST programs are chosen by schools and community teams; they are not assigned by school enrollment.",

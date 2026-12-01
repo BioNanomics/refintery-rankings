@@ -32,15 +32,15 @@
       "number": 1720,
       "kind": "team",
       "file": "assets/logos/team-1720.png",
-      "sourceUrl": "https://frc-events.firstinspires.org/2026/team/1720#teamAvatar",
-      "pageUrl": "https://frc-events.firstinspires.org/2026/team/1720",
+      "sourceUrl": "https://phyxtgears.org/wp-content/uploads/2024/02/Full-Logo-Transparent.png",
+      "pageUrl": "https://phyxtgears.org/",
       "label": "PhyXTGears logo",
       "status": "verified",
-      "note": "Unmodified 40×40 team avatar embedded as PNG data in the official FIRST 2026 team profile. Suitable for small on-screen marks; not a high-resolution print master.",
-      "sha256": "439e41560078066aeb029f336783909e4a7030e560e9cfa77119c7d8673023da",
-      "retrievedDate": "2026-10-22",
-      "width": 40,
-      "height": 40
+      "note": "Unmodified full-color team logo (transparent background) from the team's official website media library. Replaces the 40×40 FIRST avatar, which was too small to read. Used for identification; rights remain with the team.",
+      "sha256": "55c7dd7349f7a3d738fb1fc413199c36d2d1e6b34e67877224b3450d1e6b3f69",
+      "retrievedDate": "2026-12-01",
+      "width": 3011,
+      "height": 614
     },
     {
       "program": "frc",
@@ -335,6 +335,32 @@
       "status": "unverified",
       "note": "No dedicated team logo published in the official team page or its source content as of 2026-10-22. Leave the logo slot empty; the Amp Lab school/program mark belongs in the separate school slot.",
       "retrievedDate": "2026-10-22"
+    },
+    {
+      "program": "frc",
+      "number": 8431,
+      "kind": "school",
+      "file": "assets/logos/school-8103.png",
+      "sourceUrl": "https://cmsv2-assets.apptegy.net/uploads/3318/logo/3800/EastNoble.png",
+      "pageUrl": "https://hs.eastnoble.net/",
+      "label": "East Noble High School",
+      "status": "verified",
+      "note": "Same East Noble High School affiliation as FRC 8103; reuse the verified school logo, not a team logo. Official school homepage header logo, hosted by the school’s website provider; downloaded without alteration.",
+      "retrievedDate": "2026-10-22",
+      "sha256": "4e5d736bfbba0922a1ff0821e8625561018f99f085a03878441c2c414f956e3a"
+    },
+    {
+      "program": "frc",
+      "number": 8432,
+      "kind": "school",
+      "file": "assets/logos/school-8103.png",
+      "sourceUrl": "https://cmsv2-assets.apptegy.net/uploads/3318/logo/3800/EastNoble.png",
+      "pageUrl": "https://hs.eastnoble.net/",
+      "label": "East Noble High School",
+      "status": "verified",
+      "note": "Same East Noble High School affiliation as FRC 8103; reuse the verified school logo, not a team logo. Official school homepage header logo, hosted by the school’s website provider; downloaded without alteration.",
+      "retrievedDate": "2026-10-22",
+      "sha256": "4e5d736bfbba0922a1ff0821e8625561018f99f085a03878441c2c414f956e3a"
     },
     {
       "program": "frc",

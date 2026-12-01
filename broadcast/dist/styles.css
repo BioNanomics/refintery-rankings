@@ -116,6 +116,7 @@ p { margin: 0 0 1em; }
 .hero h1 > span:nth-child(3) > span { animation-delay: .24s; color: var(--mint); }
 @keyframes line-up { from { transform: translateY(105%); } to { transform: none; } }
 .hero-lede { font-family: var(--display); font-weight: 600; font-size: clamp(20px, 2.4vw, 26px); letter-spacing: .04em; text-transform: uppercase; color: #d9dde2; margin: 20px 0 32px; animation: fade-up .9s .35s var(--ease) both; }
+.hero-region { max-width: 46ch; margin: -20px 0 32px; color: #c3c8cf; font-size: clamp(14px, 1.4vw, 16px); line-height: 1.5; animation: fade-up .9s .45s var(--ease) both; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero .hero-actions { animation: fade-up .9s .45s var(--ease) both; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
