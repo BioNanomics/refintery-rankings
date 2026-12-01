@@ -16,7 +16,7 @@ from urllib.parse import quote
 
 HERE = Path(__file__).resolve().parents[1]
 DIST = HERE / "dist"
-SITE = "https://horner.github.io/refintery-rankings/"
+SITE = "https://bionanomics.github.io/refintery-rankings/"
 CONTACT = "celder@bionanomics.com"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 # Double-elimination bracket: the round a team goes out in fixes its finish (8 alliances).
@@ -367,14 +367,15 @@ def honors_guide(result):
     """What each honor means, its 2026 district-point value, and who earned it most recently."""
     guide = json.loads((HERE / "data/honors.json").read_text(encoding="utf-8"))
     latest = {}
-    for t in result["standings"]:
+    for t in sorted(result["standings"], key=lambda team: team["number"]):
         for ev in t["events"]:
             for score, key, chip, sentence in event_honors(ev):
-                row = latest.setdefault(key, {"date": "", "teams": [], "event": ev})
+                row = latest.setdefault(key, {"date": "", "events": {}})
                 if ev["endDate"] > row["date"]:
-                    row.update(date=ev["endDate"], teams=[], event=ev)
-                if ev["endDate"] == row["date"] and ev["key"] == row["event"]["key"]:
-                    row["teams"].append(t)
+                    row.update(date=ev["endDate"], events={})
+                if ev["endDate"] == row["date"]:
+                    event = row["events"].setdefault(ev["key"], {"event": ev, "teams": {}})
+                    event["teams"][t["number"]] = t
     blocks, group = [], None
     for h in guide["honors"]:
         if h["group"] != group:
@@ -382,10 +383,14 @@ def honors_guide(result):
             blocks.append(f'<h4 class="honors-group">{e(group)}</h4>')
         recent = latest.get(h["key"])
         if recent:
-            ev = recent["event"]
-            who = ", ".join(f'<a href="team/{t["number"]}/">{e(t["name"])} ({t["number"]})</a>' for t in recent["teams"])
-            note = " Offseason event: no district points." if ev["type"] == "offseason" else ""
-            recent_html = f'<p class="honor-recent"><strong>Most recent:</strong> {who} at {ext(ev["tbaUrl"], ev["name"])}, {short(ev["endDate"])}.{note}</p>'
+            recipients = []
+            for _, event in sorted(recent["events"].items()):
+                ev = event["event"]
+                who = ", ".join(f'<a href="team/{number}/">{e(team["name"])} ({number})</a>'
+                                for number, team in sorted(event["teams"].items()))
+                note = " Offseason event: no district points." if ev["type"] == "offseason" else ""
+                recipients.append(f'{who} at {ext(ev["tbaUrl"], ev["name"])}, {short(ev["endDate"])}.{note}')
+            recent_html = '<p class="honor-recent"><strong>Most recent:</strong> ' + " ".join(recipients) + '</p>'
         else:
             recent_html = '<p class="honor-recent"><strong>Most recent:</strong> no Northeast Indiana team has earned this yet in 2026.</p>'
         blocks.append(f'<details id="honor-{e(re.sub(r"[^a-z0-9]+", "-", h["key"].lower()).strip("-"))}"><summary>{e(h["label"])}</summary>'

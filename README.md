@@ -1,6 +1,6 @@
 # FIRST Robotics teams around Fort Wayne
 
-[Explore the NEI Robotics standings and season preview](https://horner.github.io/refintery-rankings/) — browse all 13 regional FRC teams on desktop or phone, follow the 2026–27 calendar, explore team profiles and the DNF invitation for schools ready to start a team, and open the research sources. The separate [Top 10 display](broadcast/dist/top10.html) provides a large-screen EPA ranking, replay previews, optional cycling, and PNG exports. Public access; no sign-in required.
+[Explore the NEI Robotics standings and season preview](https://bionanomics.github.io/refintery-rankings/) — browse all 13 regional FRC teams on desktop or phone, follow the 2026–27 calendar, explore team profiles and the DNF invitation for schools ready to start a team, and open the research sources. The separate [Top 10 display](broadcast/dist/top10.html) provides a large-screen 2026 regional ranking by FIRST Indiana district points, with Statbotics EPA as a secondary rating, replay previews, optional cycling, and PNG exports. Public access; no sign-in required.
 
 ## New to robotics? A guide for football and baseball fans
 
@@ -124,7 +124,7 @@ The Statbotics preservation script creates dated capture directories and compare
 
 ## Keeping results and the calendar current
 
-FRC results and the event calendar refresh from The Blue Alliance and FTCScout with [`scripts/fetch_tba.py`](scripts/fetch_tba.py) and [`scripts/fetch_calendar.py`](scripts/fetch_calendar.py), by hand or every Monday through the [refresh workflow](.github/workflows/refresh-data.yml), which opens a pull request for review. The Blue Alliance key is **not set yet**: copy [`tba.env.example`](tba.env.example) to `tba.env` locally, or add a `TBA_AUTH_KEY` repository secret. Full setup: [docs/tba-api.md](docs/tba-api.md).
+FRC results and the event calendar refresh from The Blue Alliance and FTCScout with [`scripts/fetch_tba.py`](scripts/fetch_tba.py) and [`scripts/fetch_calendar.py`](scripts/fetch_calendar.py), by hand or every Monday through the [refresh workflow](.github/workflows/refresh-data.yml). The workflow refreshes available sources, rebuilds and verifies the site, then commits changes directly to `main` and starts the Pages publish workflow. The FRC API refresh requires `TBA_AUTH_KEY`: copy [`tba.env.example`](tba.env.example) to `tba.env` for local runs, or configure the repository secret for Actions. Full setup: [docs/tba-api.md](docs/tba-api.md).
 
 ## Contributing corrections
 

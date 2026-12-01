@@ -6,7 +6,7 @@ The 2026–27 season preview looks ahead while keeping 2026 rankings and results
 
 ## Browse and display
 
-[Open the public site](https://horner.github.io/refintery-rankings/) for desktop and phone browsing. The home page opens on the responsive season overview. Its standings include all 13 regional FRC teams and can be sorted by official FIRST Indiana district rank or frozen Statbotics EPA. Expand a team for details or open its static team page, such as [North Side / 9119](dist/team/9119/). FTC features, the event calendar and downloadable `.ics` file, media resources, and the DNF directory remain on the home page.
+[Open the public site](https://bionanomics.github.io/refintery-rankings/) for desktop and phone browsing. The home page opens on the responsive season overview. Its standings include all 13 regional FRC teams and can be sorted by official FIRST Indiana district rank or frozen Statbotics EPA. Expand a team for details or open its static team page, such as [North Side / 9119](dist/team/9119/). FTC features, the event calendar and downloadable `.ics` file, media resources, and the DNF directory remain on the home page.
 
 The separate [Top 10 · Big screen display](dist/top10.html) uses the same generated data: the top ten teams by official FIRST Indiana district points, the same order as the standings. Its fluid layout makes room for the ranking and selected-team spotlight on a large desktop screen and adapts to a phone. Select a team for its profile and cached replay preview, enter fullscreen, or export a 1920 × 1080 PNG. Optional cycling advances the selected team every 12 seconds and is **off by default**. Replay interaction and PNG export pause cycling.
 

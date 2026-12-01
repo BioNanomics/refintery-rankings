@@ -828,7 +828,7 @@
             "playoffWins": 11,
             "playoffLosses": 6,
             "playoffTies": 0,
-            "awards": 8,
+            "awards": 7,
             "bestOpr": 95.44,
             "bestNpOpr": 88.85,
             "quickStatsNpOpr": 88.85,
@@ -913,7 +913,7 @@
         "wins": 43,
         "losses": 47,
         "ties": 0,
-        "totalAwards": 17,
+        "totalAwards": 16,
         "eventWins": 2,
         "divisionWins": 1,
         "inspireAwards": 0,
@@ -1108,18 +1108,6 @@
             "placement": 3,
             "displayName": "Division Winning Alliance (Second Pick)",
             "divisionName": "Croft",
-            "personName": null
-          },
-          {
-            "season": 2025,
-            "eventCode": "FPEMICRFT",
-            "eventName": "Michiana Premier Event Presented by GEARS - Croft Division",
-            "divisionOf": "FPEMI",
-            "type": "Winner",
-            "name": "Winning Alliance",
-            "placement": 3,
-            "displayName": "Winning Alliance (Second Pick)",
-            "divisionName": null,
             "personName": null
           }
         ]

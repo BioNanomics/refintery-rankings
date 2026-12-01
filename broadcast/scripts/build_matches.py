@@ -13,8 +13,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parent
 RESEARCH = HERE / "data/match-research"
-REPO = "https://github.com/horner/refintery-rankings/blob/main/"
-REPO_TREE = "https://github.com/horner/refintery-rankings/tree/main/"
+REPO = "https://github.com/BioNanomics/refintery-rankings/blob/main/"
+REPO_TREE = "https://github.com/BioNanomics/refintery-rankings/tree/main/"
 POLICY = (
     "Select the closest final score; equally close playoffs take priority. "
     "A different closest playoff is linked when available. Wins, losses and "

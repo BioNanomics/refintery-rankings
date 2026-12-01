@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import socket
 import time
 import urllib.error
@@ -164,6 +165,97 @@ def ordinal(n: int) -> str:
     return f"{n}{suf}"
 
 
+def unique_season_awards(season: int, events: list[dict]) -> list[dict]:
+    """Join source awards, counting parent/child division honors only once.
+
+    FTCScout can report one division win on the parent as DivisionWinner and
+    on its child event as Winner. Keep the explicit parent honor in the joined
+    list, but leave each event's source awards untouched. A parent Winner is
+    the separate overall championship honor and must also remain in the list.
+    """
+    by_code = {event["eventCode"]: event for event in events}
+
+    def words(value: str | None) -> tuple[str, ...]:
+        return tuple(re.findall(r"\w+", (value or "").casefold()))
+
+    def division_words(value: str | None) -> tuple[str, ...]:
+        label = words(value)
+        if label[:1] == ("division",):
+            label = label[1:]
+        if label[-1:] == ("division",):
+            label = label[:-1]
+        return label
+
+    def child_matches(event: dict, label: tuple[str, ...]) -> bool:
+        child_name = words(event["name"])
+        parent_name = words(by_code.get(event["divisionOf"], {}).get("name"))
+        if parent_name and child_name[:len(parent_name)] == parent_name:
+            child_name = child_name[len(parent_name):]
+        child_label = division_words(" ".join(child_name))
+        return bool(label) and child_label == label
+
+    awards = []
+    positions = {}
+    for event in events:
+        for source in event["awards"]:
+            award = {
+                "season": season,
+                "eventCode": event["eventCode"],
+                "eventName": event["name"],
+                "divisionOf": event["divisionOf"],
+                **source,
+            }
+            kind = source["type"]
+            is_division = kind in {"DivisionWinner", "DivisionFinalist"} or (
+                event["divisionOf"] and kind in {"Winner", "Finalist"}
+            )
+            if not is_division:
+                awards.append(award)
+                continue
+            competition = event["divisionOf"] or event["eventCode"]
+            if event["divisionOf"]:
+                division = ("event", event["eventCode"])
+            else:
+                label = division_words(source.get("divisionName"))
+                children = [
+                    child["eventCode"] for child in events
+                    if child["divisionOf"] == competition and child_matches(child, label)
+                ]
+                # Match only an identified division; an absent or ambiguous
+                # label must not collapse honors from distinct divisions.
+                division = ("event", children[0]) if len(children) == 1 else (
+                    "name", label or ("unknown", len(awards))
+                )
+            family = kind.removeprefix("Division")
+            key = (season, competition, division, family, source.get("placement"))
+            if key not in positions:
+                positions[key] = len(awards)
+                awards.append(award)
+            elif kind.startswith("Division"):
+                awards[positions[key]] = award
+    return awards
+
+
+def normalize_team_awards(team: dict) -> dict:
+    """Recalculate derived award facts from saved events, without API calls."""
+    awards = []
+    for season in team["seasons"]:
+        unique = unique_season_awards(season["season"], season["events"])
+        season["totals"]["awards"] = len(unique)
+        awards.extend(unique)
+    team["allTime"].update({
+        "totalAwards": len(awards),
+        "eventWins": sum(1 for a in awards if a["type"] == "Winner" and not a["divisionOf"]),
+        "divisionWins": sum(
+            1 for a in awards
+            if a["type"] == "DivisionWinner" or (a["type"] == "Winner" and a["divisionOf"])
+        ),
+        "inspireAwards": sum(1 for a in awards if a["type"] == "Inspire" and a["placement"] == 1),
+        "awards": awards,
+    })
+    return team
+
+
 def playoff_summary(matches: list[dict], team: int) -> dict | None:
     """Summarise playoff (non-Quals) matches for one event from the team's view."""
     po = [m for m in matches if m["match"]["tournamentLevel"] != "Quals"]
@@ -204,7 +296,6 @@ def build_team(n: int, today: dt.date) -> dict:
         raise RuntimeError(f"Team {n} not found on FTCScout")
     seasons_out = []
     upcoming = []
-    all_awards = []
     total_events = 0
     for season in sorted(set(info["activeSeasons"]) | {CURRENT_SEASON}):
         data = gql(SEASON_QUERY, {"n": n, "s": season})["teamByNumber"]
@@ -259,16 +350,6 @@ def build_team(n: int, today: dt.date) -> dict:
                 "eventUrl": f"https://ftcscout.org/events/{season}/{ev['code']}",
             }
             events.append(entry)
-            for a in awards:
-                all_awards.append(
-                    {
-                        "season": season,
-                        "eventCode": ev["code"],
-                        "eventName": ev["name"],
-                        "divisionOf": ev.get("divisionCode"),
-                        **a,
-                    }
-                )
             if season == CURRENT_SEASON and start > today:
                 upcoming.append(
                     {k: entry[k] for k in ("eventCode", "name", "startDate", "endDate", "type", "city", "state", "eventUrl")}
@@ -295,7 +376,7 @@ def build_team(n: int, today: dt.date) -> dict:
                     "playoffWins": sum((e["playoff"] or {}).get("wins", 0) for e in events),
                     "playoffLosses": sum((e["playoff"] or {}).get("losses", 0) for e in events),
                     "playoffTies": sum((e["playoff"] or {}).get("ties", 0) for e in events),
-                    "awards": sum(len(e["awards"]) for e in events),
+                    "awards": 0,  # Filled from unique source honors below.
                     "bestOpr": round(best_opr, 2) if best_opr is not None else None,
                     "bestNpOpr": round(best_np, 2) if best_np is not None else None,
                     "quickStatsNpOpr": round(tot["value"], 2) if tot.get("value") is not None else None,
@@ -305,7 +386,7 @@ def build_team(n: int, today: dt.date) -> dict:
             }
         )
     loc = info.get("location") or {}
-    return {
+    return normalize_team_awards({
         "teamNumber": info["number"],
         "name": info["name"],
         "schoolName": info["schoolName"],
@@ -324,20 +405,9 @@ def build_team(n: int, today: dt.date) -> dict:
             "wins": sum(s["totals"]["wins"] for s in seasons_out),
             "losses": sum(s["totals"]["losses"] for s in seasons_out),
             "ties": sum(s["totals"]["ties"] for s in seasons_out),
-            "totalAwards": len(all_awards),
-            "eventWins": sum(1 for a in all_awards if a["type"] == "Winner" and not a["divisionOf"]),
-            "divisionWins": len(
-                {
-                    (a["season"], a["divisionOf"] or a["eventCode"])
-                    for a in all_awards
-                    if a["type"] == "DivisionWinner" or (a["type"] == "Winner" and a["divisionOf"])
-                }
-            ),
-            "inspireAwards": sum(1 for a in all_awards if a["type"] == "Inspire" and a["placement"] == 1),
-            "awards": all_awards,
         },
         "upcoming": upcoming,
-    }
+    })
 
 
 def main() -> None:

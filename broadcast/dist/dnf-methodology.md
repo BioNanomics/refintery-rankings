@@ -36,7 +36,7 @@ Current/recent team-affiliated schools are omitted from the invitation table eve
 
 ## Leadership
 
-Names retain their published roles. A private-school principal or head is not relabeled superintendent. Current official district/school pages take precedence over older directories. Rows using the Indiana 2025–26 directory retain that year rather than claiming a verified 2026–27 appointment. The raw research files and offline join code are [in the repository](https://github.com/horner/refintery-rankings/tree/main/broadcast/data/dnf-research).
+Names retain their published roles. A private-school principal or head is not relabeled superintendent. Current official district/school pages take precedence over older directories. Rows using the Indiana 2025–26 directory retain that year rather than claiming a verified 2026–27 appointment. The raw research files and offline join code are [in the repository](https://github.com/BioNanomics/refintery-rankings/tree/main/broadcast/data/dnf-research).
 
 ## The first step
 

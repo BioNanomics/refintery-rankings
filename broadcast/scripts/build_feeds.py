@@ -15,7 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
 FEEDS = HERE / "dist/feeds"
-SITE = "https://horner.github.io/refintery-rankings/"
+SITE = "https://bionanomics.github.io/refintery-rankings/"
 
 
 def school_short(school):

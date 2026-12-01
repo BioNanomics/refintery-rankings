@@ -32,7 +32,7 @@
     .cols, .row { display: grid; grid-template-columns: 90px 80px 1fr 170px 150px; align-items: center; column-gap: 24px; }
     .cols { font: 700 26px/1 var(--display); color: var(--soft); letter-spacing: .08em; padding: 14px 0 8px; }
     .cols span:nth-child(n+4) { text-align: right; }
-    .rows { flex: 1; display: flex; flex-direction: column; }
+    .rows { flex: 1; min-height: 0; display: flex; flex-direction: column; }
     .row { flex: 1; border-bottom: 1px solid rgba(255, 255, 255, .15); min-height: 0; }
     .row:last-child { border-bottom: 0; }
     .rank { font: 800 56px/1 var(--display); color: var(--mint); text-align: center; }
@@ -41,6 +41,8 @@
     .mark:empty { background: transparent; }
     .name { font: 800 48px/1 var(--display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-transform: uppercase; }
     .sub { font: 500 26px/1.2 var(--font); color: var(--soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 4px; }
+    .board .name { font-size: 40px; }
+    .board .sub { font-size: 22px; line-height: 1.1; margin-top: 2px; }
     .num { font: 800 52px/1 var(--display); text-align: right; font-variant-numeric: tabular-nums; }
     .num.pts { color: var(--mint); }
     .board-foot { font: 500 24px/1.2 var(--font); color: var(--soft); padding-top: 12px; border-top: 2px solid rgba(255, 255, 255, .25); display: flex; justify-content: space-between; }
@@ -87,7 +89,7 @@
     const safe = document.getElementById('safe');
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     // Feed logo URLs point at the published site; load the same file from this copy so local previews work.
-    const local = (url) => String(url || '').replace(/^https:\/\/horner\.github\.io\/refintery-rankings\//, '../');
+    const local = (url) => String(url || '').replace(/^https:\/\/(?:bionanomics|horner)\.github\.io\/refintery-rankings\//, '../');
     const mark = (url) => `<div class="mark">${url ? `<img src="${esc(local(url))}" alt="">` : ''}</div>`;
     const day = (iso) => iso ? new Date(`${iso}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
     let rows = [];

@@ -2,7 +2,7 @@
 
 ## Preview required before merge
 
-Contributors and coding agents must include a working GitHub Pages preview hosted in their own fork for any pull request that changes the published site, data, generated output, or publishing behavior. Reviewers must be able to open and review the proposed result before merging it into `horner/refintery-rankings`.
+Contributors and coding agents must include a working GitHub Pages preview hosted in their own fork for any pull request that changes the published site, data, generated output, or publishing behavior. Reviewers must be able to open and review the proposed result before merging it into `BioNanomics/refintery-rankings`.
 
 Include a **Preview** section in the PR description with:
 

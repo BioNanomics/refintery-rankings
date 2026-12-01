@@ -297,7 +297,7 @@ The REFINERY's NEI Robotics Top 10 offers a visual way to introduce local roboti
 
 ## Source and asset credits
 
-- Research and raw captures: https://github.com/horner/refintery-rankings
+- Research and raw captures: https://github.com/BioNanomics/refintery-rankings
 - The REFINERY: https://refineryrobotics.org/
 - About / people / region: https://refineryrobotics.org/about/
 - Get involved: https://refineryrobotics.org/get-involved/

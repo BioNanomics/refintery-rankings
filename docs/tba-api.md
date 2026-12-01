@@ -2,9 +2,9 @@
 
 The site's FRC records, event finishes, awards and district standings come from [The Blue Alliance](https://www.thebluealliance.com/) (TBA). The calendar combines TBA (FRC events), [FTCScout](https://ftcscout.org/) (FTC events, no key needed) and hand-checked entries.
 
-**Status:** the scripts and the refresh workflow are ready, but **no API key is set yet**. Until one is added:
+The scripts use a TBA key when one is configured locally or in GitHub Actions. Without a key:
 
-- FRC results stay at the October 22, 2026 capture in [`broadcast/data/tba/results-2026.json`](../broadcast/data/tba/results-2026.json), taken from TBA's public team pages.
+- FRC results retain the committed capture in [`broadcast/data/tba/results-2026.json`](../broadcast/data/tba/results-2026.json).
 - FRC calendar entries come from [`broadcast/data/calendar-manual.json`](../broadcast/data/calendar-manual.json).
 - FTC calendar entries still refresh from FTCScout.
 
