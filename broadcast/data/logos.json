@@ -415,6 +415,21 @@
     {
       "program": "frc",
       "number": 10411,
+      "kind": "school",
+      "file": "assets/logos/school-10411.png",
+      "sourceUrl": "https://static.eventlink.com/public/4acfcb51-489d-40f1-a046-9f10c4d812d8/2703282c-1628-45e7-8459-e96b9138abc8/blob",
+      "pageUrl": "https://websites.eventlink.com/s/waynegenerals/",
+      "label": "Wayne High School",
+      "status": "verified",
+      "note": "Unmodified Wayne Generals school athletics emblem from the official Eventlink header. The page labels it Wayne High School Logo and identifies the school at 9100 Winchester Road, Fort Wayne, Indiana. Original proportions and colors are preserved; rights remain with the mark owner.",
+      "retrievedDate": "2026-12-01",
+      "sha256": "abd1b948d375d67e1879f49eaeef7448ebea2f077d01167fd669b448309f6a40",
+      "width": 150,
+      "height": 150
+    },
+    {
+      "program": "frc",
+      "number": 10411,
       "kind": "team",
       "file": "assets/logos/team-10411.svg",
       "sourceUrl": "https://raw.githubusercontent.com/BioNanomics/REFINERY-site/main/src/assets/teams/frc-10411-g-code-generals.svg",
