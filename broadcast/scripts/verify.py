@@ -184,7 +184,7 @@ def main():
     csv_rows = (HERE / "dist/standings-2026.csv").read_text(encoding="utf-8").strip().splitlines()
     require(len(csv_rows) == len(standings) + 1, "Standings CSV is missing teams")
     require(all(link["url"].startswith(("https://", "http://")) and link["source"] for t in standings for link in t["teamLinks"]), "Team link without a source")
-    require(all(t["logos"].get("team", {}).get("file") or t["logos"].get("school", {}).get("file") for t in standings if t["number"] != 1720) and standings, "A standings team has no logo")
+    require(standings and all(t["logos"].get(kind, {}).get("file") for t in standings for kind in ("school", "team")), "A standings team is missing its school/organization or robotics team logo")
     require(".md\"" not in (HERE / "dist/index.html").read_text(encoding="utf-8"), "The site links a raw Markdown file")
     cards = load(HERE / "data/share-images.json")["cards"]
     require(cards["home"]["fingerprint"] == fingerprint(home_facts(data)) and (HERE / "dist" / cards["home"]["file"]).is_file(), "Home share card is stale; rerun build_share_images.py")
