@@ -53,13 +53,13 @@ The score columns below always read **Red–Blue**. Margin is the absolute diffe
 
 ## Source trail
 
-- [Normalized library](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-highlights.json)
-- [FRC complete candidates and verification](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-research/frc-verified.json)
-- [FRC selected match scorecards](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-research/frc-match-scorecards.json)
-- [FRC original schedule captures and research scripts](https://github.com/horner/refintery-rankings/tree/main/broadcast/data/match-research/frc-sources/)
-- [FTC candidates, participant flags and exclusions](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-research/ftc-candidates.json)
-- [FTC original event and match responses](https://github.com/horner/refintery-rankings/tree/main/broadcast/data/match-research/ftc-sources/)
-- [FRC video associations and metadata references](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-research/video-links.json)
-- [FTC timestamp associations and chapter references](https://github.com/horner/refintery-rankings/blob/main/broadcast/data/match-research/video-ftc-links.json)
+- [Normalized library](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-highlights.json)
+- [FRC complete candidates and verification](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-research/frc-verified.json)
+- [FRC selected match scorecards](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-research/frc-match-scorecards.json)
+- [FRC original schedule captures and research scripts](https://github.com/BioNanomics/refintery-rankings/tree/main/broadcast/data/match-research/frc-sources/)
+- [FTC candidates, participant flags and exclusions](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-research/ftc-candidates.json)
+- [FTC original event and match responses](https://github.com/BioNanomics/refintery-rankings/tree/main/broadcast/data/match-research/ftc-sources/)
+- [FRC video associations and metadata references](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-research/video-links.json)
+- [FTC timestamp associations and chapter references](https://github.com/BioNanomics/refintery-rankings/blob/main/broadcast/data/match-research/video-ftc-links.json)
 
 The website build reads these preserved files offline. Rebuilding does not silently fetch a newer season, replace a selected match or change the historical rankings.

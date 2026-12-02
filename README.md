@@ -1,6 +1,6 @@
 # FIRST Robotics teams around Fort Wayne
 
-[Explore the NEI Robotics standings and season preview](https://horner.github.io/refintery-rankings/) — browse all 13 regional FRC teams on desktop or phone, follow the 2026–27 calendar, explore team profiles and the DNF invitation for schools ready to start a team, and open the research sources. The separate [Top 10 display](broadcast/dist/top10.html) provides a large-screen EPA ranking, replay previews, optional cycling, and PNG exports. Public access; no sign-in required.
+[Explore the NEI Robotics standings and season preview](https://bionanomics.github.io/refintery-rankings/) — browse all 13 regional FRC teams on desktop or phone, follow the 2026–27 calendar, explore team profiles and the DNF invitation for schools ready to start a team, and open the research sources. The separate [Top 10 display](broadcast/dist/top10.html) provides a large-screen 2026 regional ranking by FIRST Indiana district points, with Statbotics EPA as a secondary rating, replay previews, optional cycling, and PNG exports. Public access; no sign-in required.
 
 ## New to robotics? A guide for football and baseball fans
 
@@ -53,9 +53,9 @@ School-linked **2026 Statbotics rankings, recorded FIRST seasons, and public coa
 | [Team directory](docs/team-directory.md) | School and team links, EPA/state/world ranks, seasons, distances, adult and student roles |
 | [Combined JSON](data/teams.json) | Complete joined dataset, including qualifications, evidence URLs, geographic points, and snapshot metadata |
 | [Team CSV](data/teams.csv) | One row per team; 17 rows with explicit source and qualification columns |
-| [Leadership CSV](data/leadership.csv) | One row per person-role record; 37 rows with dates, status, notes, and sources |
+| [Leadership CSV](data/leadership.csv) | One row per person-role record; 34 rows with dates, status, notes, and sources |
 | [Leadership findings](docs/leadership-findings.md) | Detailed source evidence, historical roles, captain/representative distinctions, and gaps |
-| [Source catalog](docs/sources.md) / [JSON](data/sources.json) | 148 unique source URLs |
+| [Source catalog](docs/sources.md) / [JSON](data/sources.json) | 146 unique source URLs |
 | [Methodology](docs/methodology.md) | Metric definitions, scope, dates, affiliations, and inclusion rules |
 | [Geographic verification](docs/geographic-scope.md) | Documented origin, source coordinates, distance calculations, and exclusions |
 | [Statbotics provenance](docs/statbotics-provenance.md) | Official cache, exact source fields, freshness limit, and reproduction instructions |
@@ -65,7 +65,7 @@ School-linked **2026 Statbotics rankings, recorded FIRST seasons, and public coa
 
 | School / organization | FRC team | Approx. miles | FIRST seasons through 2026 | EPA | State EPA rank | World EPA rank |
 |---|---|---:|---|---:|---:|---:|
-| [Huntington North High School / Huntington County 4-H](https://hnhs.hccsc.k12.in.us/) | [1501 Team THRUST](https://www.statbotics.io/team/1501/2026) | 23.3 | [22 (2005–2026)](https://frc-events.firstinspires.org/team/1501) | 118.71 | IN 12 / 68 | 438 / 3,724 |
+| [Huntington County 4-H Robotics](https://huntingtonrobotics.org/) | [1501 Team THRUST](https://www.statbotics.io/team/1501/2026) | 23.3 | [22 (2005–2026)](https://frc-events.firstinspires.org/team/1501) | 118.71 | IN 12 / 68 | 438 / 3,724 |
 | [East Central Indiana Robotics (community team)](https://phyxtgears.org/) | [1720 PhyXTGears](https://www.statbotics.io/team/1720/2026) | 51.4 | [21 (2006–2026)](https://frc-events.firstinspires.org/team/1720) | 118.52 | IN 13 / 68 | 440 / 3,724 |
 | [North Side High School](https://northside.fortwayneschools.org/about-us/robotics) | [9119 Iron Legends](https://www.statbotics.io/team/9119/2026) | 1.2 | [4 (2023–2026)](https://frc-events.firstinspires.org/team/9119) | 75.10 | IN 22 / 68 | 868 / 3,724 |
 | [R. Nelson Snider High School](https://snider.fortwayneschools.org/) | [9431 The Gold Standard](https://www.statbotics.io/team/9431/2026) | 3.4 | [3 (2024–2026)](https://frc-events.firstinspires.org/team/9431) | 68.51 | IN 24 / 68 | 984 / 3,724 |
@@ -124,9 +124,11 @@ The Statbotics preservation script creates dated capture directories and compare
 
 ## Keeping results and the calendar current
 
-FRC results and the event calendar refresh from The Blue Alliance and FTCScout with [`scripts/fetch_tba.py`](scripts/fetch_tba.py) and [`scripts/fetch_calendar.py`](scripts/fetch_calendar.py), by hand or every Monday through the [refresh workflow](.github/workflows/refresh-data.yml), which opens a pull request for review. The Blue Alliance key is **not set yet**: copy [`tba.env.example`](tba.env.example) to `tba.env` locally, or add a `TBA_AUTH_KEY` repository secret. Full setup: [docs/tba-api.md](docs/tba-api.md).
+FRC results and the event calendar refresh from The Blue Alliance and FTCScout with [`scripts/fetch_tba.py`](scripts/fetch_tba.py) and [`scripts/fetch_calendar.py`](scripts/fetch_calendar.py), by hand or every Monday through the [refresh workflow](.github/workflows/refresh-data.yml). The workflow refreshes available sources, rebuilds and verifies the site, then commits changes directly to `main` and starts the Pages publish workflow. The FRC API refresh requires `TBA_AUTH_KEY`: copy [`tba.env.example`](tba.env.example) to `tba.env` for local runs, or configure the repository secret for Actions. Full setup: [docs/tba-api.md](docs/tba-api.md).
 
 ## Contributing corrections
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the contributor and coding-agent workflow, including the requirement to provide a Pages preview from your own fork before merge.
 
 For a coach, captain, or representative correction, supply the team number, exact role, applicable season, and a public school/team source. Add the new evidence with its date; retain historical evidence as historical. Update the curated input files, rebuild the exports, and verify them. A student's quote or an award nomination alone does not establish a captain title.
 
