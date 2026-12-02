@@ -220,7 +220,9 @@ def main():
         for team in teams:
             expected = {r["kind"]: r for r in marks if r["program"] == program and r["number"] == team["number"]}
             require(team["logos"] == expected, "Logo joined to the wrong team or program")
-    require(not data["top10"][1]["logos"]["school"].get("file"), "Community team incorrectly assigned a school mark")
+    for number in (1501, 1720):
+        organization = next(t for t in data["top10"] if t["number"] == number)["logos"]["school"]
+        require(organization.get("file") and organization.get("entityType") == "organization", "Community program lost its organization mark or was assigned a school mark")
     for file in (HERE / "dist").rglob("*"):
         if file.suffix not in {".html", ".css", ".js", ".md", ".json", ".svg"}:
             continue

@@ -1892,6 +1892,22 @@
       "number": 1501,
       "name": "Team THRUST",
       "logos": {
+        "school": {
+          "program": "frc",
+          "number": 1501,
+          "kind": "school",
+          "entityType": "organization",
+          "file": "assets/logos/organization-1501.png",
+          "sourceUrl": "https://www.extension.purdue.edu/county/huntington/_media/4hclover.jpg",
+          "pageUrl": "https://www.extension.purdue.edu/county/huntington/4-h/meetourclubs.html",
+          "label": "4-H organization emblem — Huntington County 4-H Robotics",
+          "status": "verified",
+          "note": "Unmodified 4-H emblem published by Purdue Extension Huntington County, whose clubs directory lists Huntington County 4-H Robotics. Identifies the parent organization, not a single school. Original colors, proportions and legal identifier are preserved; rights remain with the mark owner. The source URL ends in .jpg but serves PNG bytes. Team affiliation: https://huntingtonrobotics.org/faq/",
+          "sha256": "27c66d5dd8cd751939480bfda521521a2fbc01e828bd7da62ccf377a81a18d71",
+          "retrievedDate": "2026-12-01",
+          "width": 1200,
+          "height": 1252
+        },
         "team": {
           "program": "frc",
           "number": 1501,
@@ -1983,13 +1999,17 @@
           "program": "frc",
           "number": 1720,
           "kind": "school",
-          "file": null,
-          "sourceUrl": null,
+          "file": "assets/logos/team-1720.png",
+          "sourceUrl": "https://phyxtgears.org/wp-content/uploads/2024/02/Full-Logo-Transparent.png",
           "pageUrl": "https://phyxtgears.org/",
-          "label": "East Central Indiana Robotics",
-          "status": "no-school",
-          "note": "Community team, not a single-school team; no school logo assigned. The robotics team logo identifies this organization.",
-          "retrievedDate": "2026-10-22"
+          "label": "East Central Indiana Robotics / PhyXTGears organization logo",
+          "status": "verified",
+          "note": "The community organization and FRC team share the official PhyXTGears mark. The organization website identifies itself as East Central Indiana Robotics (ECIR), PhyXTGears Team 1720. The same unmodified logo identifies the organization here; this is not a school affiliation. Rights remain with the mark owner.",
+          "sha256": "55c7dd7349f7a3d738fb1fc413199c36d2d1e6b34e67877224b3450d1e6b3f69",
+          "retrievedDate": "2026-12-01",
+          "width": 3011,
+          "height": 614,
+          "entityType": "organization"
         },
         "team": {
           "program": "frc",
@@ -3734,6 +3754,22 @@
       "county": "Huntington",
       "affiliationNote": "Run by Huntington County 4-H Robotics, a community 4-H program open to high-school students countywide; Huntington North High School lists the team among its clubs.",
       "logos": {
+        "school": {
+          "program": "frc",
+          "number": 1501,
+          "kind": "school",
+          "entityType": "organization",
+          "file": "assets/logos/organization-1501.png",
+          "sourceUrl": "https://www.extension.purdue.edu/county/huntington/_media/4hclover.jpg",
+          "pageUrl": "https://www.extension.purdue.edu/county/huntington/4-h/meetourclubs.html",
+          "label": "4-H organization emblem — Huntington County 4-H Robotics",
+          "status": "verified",
+          "note": "Unmodified 4-H emblem published by Purdue Extension Huntington County, whose clubs directory lists Huntington County 4-H Robotics. Identifies the parent organization, not a single school. Original colors, proportions and legal identifier are preserved; rights remain with the mark owner. The source URL ends in .jpg but serves PNG bytes. Team affiliation: https://huntingtonrobotics.org/faq/",
+          "sha256": "27c66d5dd8cd751939480bfda521521a2fbc01e828bd7da62ccf377a81a18d71",
+          "retrievedDate": "2026-12-01",
+          "width": 1200,
+          "height": 1252
+        },
         "team": {
           "program": "frc",
           "number": 1501,
@@ -4568,13 +4604,17 @@
           "program": "frc",
           "number": 1720,
           "kind": "school",
-          "file": null,
-          "sourceUrl": null,
+          "file": "assets/logos/team-1720.png",
+          "sourceUrl": "https://phyxtgears.org/wp-content/uploads/2024/02/Full-Logo-Transparent.png",
           "pageUrl": "https://phyxtgears.org/",
-          "label": "East Central Indiana Robotics",
-          "status": "no-school",
-          "note": "Community team, not a single-school team; no school logo assigned. The robotics team logo identifies this organization.",
-          "retrievedDate": "2026-10-22"
+          "label": "East Central Indiana Robotics / PhyXTGears organization logo",
+          "status": "verified",
+          "note": "The community organization and FRC team share the official PhyXTGears mark. The organization website identifies itself as East Central Indiana Robotics (ECIR), PhyXTGears Team 1720. The same unmodified logo identifies the organization here; this is not a school affiliation. Rights remain with the mark owner.",
+          "sha256": "55c7dd7349f7a3d738fb1fc413199c36d2d1e6b34e67877224b3450d1e6b3f69",
+          "retrievedDate": "2026-12-01",
+          "width": 3011,
+          "height": 614,
+          "entityType": "organization"
         },
         "team": {
           "program": "frc",
