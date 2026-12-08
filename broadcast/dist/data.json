@@ -3175,13 +3175,38 @@
         "history": {
           "url": "https://ftcscout.org/teams/22331",
           "rookieYear": 2022,
-          "seasonsPlayed": 4,
-          "events": 17,
-          "record": "43-47-0",
-          "awards": 16,
-          "eventWins": 2,
+          "seasonsPlayed": 5,
+          "events": 18,
+          "record": "46-49-0",
+          "awards": 18,
+          "eventWins": 3,
           "inspireAwards": 0,
           "seasons": [
+            {
+              "season": 2026,
+              "label": "2026-27",
+              "name": null,
+              "record": "3-2-0",
+              "awards": 2,
+              "bestNpOpr": 39.66,
+              "events": [
+                {
+                  "name": "Westfield 2 QT",
+                  "startDate": "2026-12-06",
+                  "endDate": "2026-12-06",
+                  "type": "Qualifier",
+                  "url": "https://ftcscout.org/events/2026/USINWEQ2",
+                  "qualRank": 8,
+                  "qualRecord": "3-2-0",
+                  "npOpr": 39.66,
+                  "playoff": "Captain · 4-0",
+                  "awards": [
+                    "Winning Alliance (Captain)",
+                    "Connect Award – 1st Place"
+                  ]
+                }
+              ]
+            },
             {
               "season": 2025,
               "label": "2025-26",
@@ -3471,16 +3496,6 @@
           ],
           "upcoming": [
             {
-              "eventCode": "USINWEQ2",
-              "name": "Westfield 2 QT",
-              "startDate": "2026-12-06",
-              "endDate": "2026-12-06",
-              "type": "Qualifier",
-              "city": "Westfield",
-              "state": "IN",
-              "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
-            },
-            {
               "eventCode": "USINMIQ",
               "name": "Mishawaka QT",
               "startDate": "2027-02-28",
@@ -3699,24 +3714,39 @@
         "history": {
           "url": "https://ftcscout.org/teams/36124",
           "rookieYear": 2026,
-          "seasonsPlayed": 0,
-          "events": 0,
-          "record": "0-0-0",
-          "awards": 0,
+          "seasonsPlayed": 1,
+          "events": 1,
+          "record": "4-1-0",
+          "awards": 1,
           "eventWins": 0,
           "inspireAwards": 0,
-          "seasons": [],
-          "upcoming": [
+          "seasons": [
             {
-              "eventCode": "USINWEQ2",
-              "name": "Westfield 2 QT",
-              "startDate": "2026-12-06",
-              "endDate": "2026-12-06",
-              "type": "Qualifier",
-              "city": "Westfield",
-              "state": "IN",
-              "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
-            },
+              "season": 2026,
+              "label": "2026-27",
+              "name": null,
+              "record": "4-1-0",
+              "awards": 1,
+              "bestNpOpr": 35.32,
+              "events": [
+                {
+                  "name": "Westfield 2 QT",
+                  "startDate": "2026-12-06",
+                  "endDate": "2026-12-06",
+                  "type": "Qualifier",
+                  "url": "https://ftcscout.org/events/2026/USINWEQ2",
+                  "qualRank": 13,
+                  "qualRecord": "4-1-0",
+                  "npOpr": 35.32,
+                  "playoff": null,
+                  "awards": [
+                    "Think Award – 1st Place"
+                  ]
+                }
+              ]
+            }
+          ],
+          "upcoming": [
             {
               "eventCode": "USINSHQ",
               "name": "Shoals QT",
@@ -5483,6 +5513,11 @@
         "registered": [
           {
             "year": 2027,
+            "eventKey": "2027inlaf",
+            "event": "FIN District Lafayette Event"
+          },
+          {
+            "year": 2027,
             "eventKey": "2027inmis",
             "event": "FIN District Mishawaka Event"
           }
@@ -5839,6 +5874,11 @@
           }
         ],
         "registered": [
+          {
+            "year": 2027,
+            "eventKey": "2027inlaf",
+            "event": "FIN District Lafayette Event"
+          },
           {
             "year": 2027,
             "eventKey": "2027inmis",
@@ -6248,8 +6288,8 @@
           },
           {
             "year": 2027,
-            "eventKey": "2027inmis",
-            "event": "FIN District Mishawaka Event"
+            "eventKey": "2027insel",
+            "event": "FIN District Sellersburg Event"
           }
         ]
       },
@@ -6854,6 +6894,11 @@
             "year": 2027,
             "eventKey": "2027inftw",
             "event": "FIN District Fort Wayne Event"
+          },
+          {
+            "year": 2027,
+            "eventKey": "2027inlaf",
+            "event": "FIN District Lafayette Event"
           }
         ]
       },
@@ -7847,6 +7892,11 @@
             "year": 2027,
             "eventKey": "2027inftw",
             "event": "FIN District Fort Wayne Event"
+          },
+          {
+            "year": 2027,
+            "eventKey": "2027inlaf",
+            "event": "FIN District Lafayette Event"
           }
         ]
       },
@@ -8271,6 +8321,11 @@
             "year": 2027,
             "eventKey": "2027inftw",
             "event": "FIN District Fort Wayne Event"
+          },
+          {
+            "year": 2027,
+            "eventKey": "2027inlaf",
+            "event": "FIN District Lafayette Event"
           }
         ]
       },
@@ -8470,7 +8525,7 @@
   ],
   "calendar": {
     "season": "2026–27",
-    "retrievedDate": "2026-11-11",
+    "retrievedDate": "2026-12-08",
     "sources": [
       "FTCScout events API",
       "The Blue Alliance (hand-checked; no API key set)",
@@ -8588,12 +8643,7 @@
         "description": "Qualifying tournament. Top teams and award winners earn spots at the Indiana FTC State Championship.",
         "url": "https://ftcscout.org/events/2026/USINWEQ1",
         "watch": [],
-        "source": "FTCScout",
-        "entrants": {
-          "posted": true,
-          "count": 31,
-          "local": []
-        }
+        "source": "FTCScout"
       },
       {
         "id": "ftc-usinweq2",
@@ -8609,15 +8659,7 @@
         "description": "Qualifying tournament. Top teams and award winners earn spots at the Indiana FTC State Championship.",
         "url": "https://ftcscout.org/events/2026/USINWEQ2",
         "watch": [],
-        "source": "FTCScout",
-        "entrants": {
-          "posted": true,
-          "count": 25,
-          "local": [
-            22331,
-            36124
-          ]
-        }
+        "source": "FTCScout"
       },
       {
         "id": "frc-kickoff-2027",
@@ -8652,7 +8694,7 @@
         "source": "FTCScout",
         "entrants": {
           "posted": true,
-          "count": 34,
+          "count": 35,
           "local": []
         }
       },
@@ -8735,7 +8777,7 @@
         "source": "FTCScout",
         "entrants": {
           "posted": true,
-          "count": 31,
+          "count": 32,
           "local": [
             22331,
             25638
@@ -8783,7 +8825,6 @@
           "posted": true,
           "local": [
             1501,
-            4982,
             9119,
             9431,
             10172
@@ -8811,6 +8852,7 @@
           "posted": true,
           "local": [
             1720,
+            4982,
             8742,
             10411,
             10434
@@ -8837,6 +8879,11 @@
         "entrants": {
           "posted": true,
           "local": [
+            8103,
+            8431,
+            8432,
+            9119,
+            9431,
             10332
           ],
           "note": "Local teams registered so far. The full entry list posts closer to the event."

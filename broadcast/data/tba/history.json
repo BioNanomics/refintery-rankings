@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "The Blue Alliance public team history pages",
-  "retrievedDate": "2026-11-10",
+  "retrievedDate": "2026-12-08",
   "method": "Each team's https://www.thebluealliance.com/team/{n}/history page was saved; its competition list (year, event, awards) and blue-banner list were extracted as shown. Event wins count District Event Winner, Regional Winners and championship winner awards. Future-year rows are event registrations, not results.",
   "teams": [
     {
@@ -715,8 +715,8 @@
       ],
       "teamNumber": 1501,
       "tbaUrl": "https://www.thebluealliance.com/team/1501/history",
-      "responseSha256": "1dc619f17e310159cca18a9c48b7d8b51a283ceba03f21a56863c44100e259ad",
-      "responseBytes": 69932,
+      "responseSha256": "42f6a69df177bd13f30a0cf19aeb6dc3a64f2729aa20704bd93e6bb8afbd128a",
+      "responseBytes": 70541,
       "eventWins": 16,
       "awardCount": 72,
       "seasonsPlayed": 22,
@@ -1263,8 +1263,8 @@
       ],
       "teamNumber": 1720,
       "tbaUrl": "https://www.thebluealliance.com/team/1720/history",
-      "responseSha256": "2606675a75d325faaf5a0f9956084dabda3713df5b3feb797df58d6123c8822a",
-      "responseBytes": 51405,
+      "responseSha256": "46f044c5bfb086c50e1407dbddc4cd68eca1dd61bebfc1547a17515be34834d8",
+      "responseBytes": 52008,
       "eventWins": 2,
       "awardCount": 37,
       "seasonsPlayed": 21,
@@ -1294,8 +1294,8 @@
         },
         {
           "year": 2027,
-          "eventKey": "2027inmis",
-          "event": "FIN District Mishawaka Event",
+          "eventKey": "2027insel",
+          "event": "FIN District Sellersburg Event",
           "awards": []
         },
         {
@@ -1524,8 +1524,8 @@
       ],
       "teamNumber": 4982,
       "tbaUrl": "https://www.thebluealliance.com/team/4982/history",
-      "responseSha256": "ee3cdf75469dc052a02bb2567c1af29dacfb7e315ecfa458c5abbf4dbc227e37",
-      "responseBytes": 32701,
+      "responseSha256": "1dc30cf122d80e7c6281d1204bb66eaba0a15e3a094ad8b769a1d88db9be9702",
+      "responseBytes": 33312,
       "eventWins": 2,
       "awardCount": 12,
       "seasonsPlayed": 13,
@@ -1538,8 +1538,8 @@
         },
         {
           "year": 2027,
-          "eventKey": "2027inmis",
-          "event": "FIN District Mishawaka Event",
+          "eventKey": "2027insel",
+          "event": "FIN District Sellersburg Event",
           "awards": []
         }
       ]
@@ -1608,8 +1608,8 @@
       ],
       "teamNumber": 10434,
       "tbaUrl": "https://www.thebluealliance.com/team/10434/history",
-      "responseSha256": "61a6a513381013c1aabb5890fbc2a824dbf79d20272f5bff1d95bb4d80b8d733",
-      "responseBytes": 20769,
+      "responseSha256": "b52e2825bf574d5864f2910e4f4f5a43f88a2d354c5050a825983d745841a8f0",
+      "responseBytes": 21378,
       "eventWins": 1,
       "awardCount": 2,
       "seasonsPlayed": 2,
@@ -1631,6 +1631,12 @@
     {
       "rookieYear": 2023,
       "events": [
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
+          "awards": []
+        },
         {
           "year": 2027,
           "eventKey": "2027inmis",
@@ -1705,12 +1711,18 @@
       "banners": [],
       "teamNumber": 9119,
       "tbaUrl": "https://www.thebluealliance.com/team/9119/history",
-      "responseSha256": "b16002d29f7296464372a51cb9dbcc3402f5edb793d608e7c024427234fc695d",
-      "responseBytes": 21153,
+      "responseSha256": "d0412482fb327e9d3cb21eea3ce066843e9d01a0a6d618cafdd88f37da4ff523",
+      "responseBytes": 22029,
       "eventWins": 0,
       "awardCount": 2,
       "seasonsPlayed": 4,
       "registered": [
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
+          "awards": []
+        },
         {
           "year": 2027,
           "eventKey": "2027inmis",
@@ -1722,6 +1734,12 @@
     {
       "rookieYear": 2024,
       "events": [
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
+          "awards": []
+        },
         {
           "year": 2027,
           "eventKey": "2027inmis",
@@ -1798,12 +1816,18 @@
       "banners": [],
       "teamNumber": 9431,
       "tbaUrl": "https://www.thebluealliance.com/team/9431/history",
-      "responseSha256": "33dd0be66f8d06f72c4b5495c3e6e3b07a042c0c69f2c5e88f31a40085a4e232",
-      "responseBytes": 22977,
+      "responseSha256": "bed2650bcbd2ec72b8d4c9e47d36631696f66e9daa8342dc0a48e88ff135ec6a",
+      "responseBytes": 23847,
       "eventWins": 0,
       "awardCount": 3,
       "seasonsPlayed": 3,
       "registered": [
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
+          "awards": []
+        },
         {
           "year": 2027,
           "eventKey": "2027inmis",
@@ -1884,8 +1908,8 @@
       ],
       "teamNumber": 10332,
       "tbaUrl": "https://www.thebluealliance.com/team/10332/history",
-      "responseSha256": "111373cf42b7316bb84d14a9aa2034aa9cd8fed34cc803c18b677bb4d134c3db",
-      "responseBytes": 21668,
+      "responseSha256": "a88220383a9fc62f2c9614921f14687c65d80b09358d9ca577f19deb99964428",
+      "responseBytes": 22277,
       "eventWins": 1,
       "awardCount": 3,
       "seasonsPlayed": 2,
@@ -1963,8 +1987,8 @@
       "banners": [],
       "teamNumber": 10172,
       "tbaUrl": "https://www.thebluealliance.com/team/10172/history",
-      "responseSha256": "2190db875b2c325e99488eda984107ae880c0d71a50db057b572e240fd3928f2",
-      "responseBytes": 20196,
+      "responseSha256": "92d891f67c9acf01f82265ac51e0df52297af0317011c9aaf2d1e75cf62468ea",
+      "responseBytes": 20805,
       "eventWins": 0,
       "awardCount": 2,
       "seasonsPlayed": 2,
@@ -1990,6 +2014,12 @@
           "year": 2027,
           "eventKey": "2027inftw",
           "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
           "awards": []
         },
         {
@@ -2115,8 +2145,8 @@
       ],
       "teamNumber": 8103,
       "tbaUrl": "https://www.thebluealliance.com/team/8103/history",
-      "responseSha256": "590bc83b88062e78126a219f8d2bcf6eab4f8ff5f0ff80e4cbff2896280c4f46",
-      "responseBytes": 24392,
+      "responseSha256": "d663b51368bafcf0b5df37c776c31e9a8d347d09490683fd8aaef35913bd77d0",
+      "responseBytes": 25268,
       "eventWins": 1,
       "awardCount": 3,
       "seasonsPlayed": 7,
@@ -2125,6 +2155,12 @@
           "year": 2027,
           "eventKey": "2027inftw",
           "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
           "awards": []
         }
       ]
@@ -2136,6 +2172,12 @@
           "year": 2027,
           "eventKey": "2027inftw",
           "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
           "awards": []
         },
         {
@@ -2168,8 +2210,8 @@
       "banners": [],
       "teamNumber": 8431,
       "tbaUrl": "https://www.thebluealliance.com/team/8431/history",
-      "responseSha256": "7f7b6fa65bc1bf831969bb5b8e965efbfa0bad8080a521116bdfb0979d663b45",
-      "responseBytes": 19181,
+      "responseSha256": "a1ca3c267fc645658e47c5872eef892e33ffffeb2c6bba3ce9f48176cbbab319",
+      "responseBytes": 20057,
       "eventWins": 0,
       "awardCount": 1,
       "seasonsPlayed": 2,
@@ -2178,6 +2220,12 @@
           "year": 2027,
           "eventKey": "2027inftw",
           "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
           "awards": []
         }
       ]
@@ -2324,8 +2372,8 @@
       "banners": [],
       "teamNumber": 8742,
       "tbaUrl": "https://www.thebluealliance.com/team/8742/history",
-      "responseSha256": "2ea4e6c4cdf09f4ad31794ae5720e394ebbde54c8943f5c233929a6c0778e571",
-      "responseBytes": 25172,
+      "responseSha256": "0301ba1fb60ce622e2603e25d9832bf03705306eaa4f0a21f03e40d63fee017d",
+      "responseBytes": 25781,
       "eventWins": 0,
       "awardCount": 6,
       "seasonsPlayed": 5,
@@ -2395,8 +2443,8 @@
       "banners": [],
       "teamNumber": 10411,
       "tbaUrl": "https://www.thebluealliance.com/team/10411/history",
-      "responseSha256": "2f6f32224b49fc24f62b0b915da84d0de00e0a8174f8e869ebf54dc7704abda8",
-      "responseBytes": 19663,
+      "responseSha256": "7c8cd16aa35a73a7cb12f3e0f8a697b7bfebb70d637a48c4fc563e0636e6decb",
+      "responseBytes": 20272,
       "eventWins": 0,
       "awardCount": 1,
       "seasonsPlayed": 2,
@@ -2425,6 +2473,12 @@
           "awards": []
         },
         {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
+          "awards": []
+        },
+        {
           "year": 2026,
           "eventKey": "2026infor",
           "event": "Monster Match",
@@ -2446,8 +2500,8 @@
       "banners": [],
       "teamNumber": 8432,
       "tbaUrl": "https://www.thebluealliance.com/team/8432/history",
-      "responseSha256": "c14048bf841effc9c8e9e07173299cb1157746c95c07269d83e6f7fee49f9c90",
-      "responseBytes": 18507,
+      "responseSha256": "bf7e2d113cafa1d7593cbb9abde4e53deb8e447d5b2f6d2a560ffd66c20d8157",
+      "responseBytes": 19383,
       "eventWins": 0,
       "awardCount": 0,
       "seasonsPlayed": 1,
@@ -2456,6 +2510,12 @@
           "year": 2027,
           "eventKey": "2027inftw",
           "event": "FIN District Fort Wayne Event",
+          "awards": []
+        },
+        {
+          "year": 2027,
+          "eventKey": "2027inlaf",
+          "event": "FIN District Lafayette Event",
           "awards": []
         }
       ]

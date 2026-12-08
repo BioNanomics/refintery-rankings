@@ -92,7 +92,7 @@
     "venue": "Westfield Middle School",
     "city": "Westfield",
     "state": "IN",
-    "local_teams": "22331, 36124",
+    "local_teams": "",
     "url": "https://ftcscout.org/events/2026/USINWEQ2"
   },
   {
@@ -188,7 +188,7 @@
     "venue": "Penn High School",
     "city": "Mishawaka",
     "state": "IN",
-    "local_teams": "1501, 4982, 9119, 9431, 10172",
+    "local_teams": "1501, 9119, 9431, 10172",
     "url": "https://www.thebluealliance.com/event/2027inmis"
   },
   {
@@ -200,7 +200,7 @@
     "venue": "Silver Creek Senior High School",
     "city": "Sellersburg",
     "state": "IN",
-    "local_teams": "1720, 8742, 10411, 10434",
+    "local_teams": "1720, 4982, 8742, 10411, 10434",
     "url": "https://www.thebluealliance.com/event/2027insel"
   },
   {
@@ -212,7 +212,7 @@
     "venue": "Jefferson High School",
     "city": "Lafayette",
     "state": "IN",
-    "local_teams": "10332",
+    "local_teams": "8103, 8431, 8432, 9119, 9431, 10332",
     "url": "https://www.thebluealliance.com/event/2027inlaf"
   },
   {

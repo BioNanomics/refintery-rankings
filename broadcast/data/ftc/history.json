@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FTCScout public GraphQL API",
   "sourceUrl": "https://api.ftcscout.org/graphql",
-  "retrievedDate": "2026-11-11",
+  "retrievedDate": "2026-12-08",
   "method": "Queried FTCScout teamByNumber for each team and, per active season, its event participations (event info, qualification stats, awards) and matches (to derive playoff records); eventWins counts 'Winning Alliance' awards (captain/first/second pick) at top-level events, divisionWins counts division-level winning alliances, and inspireAwards counts 1st-place Inspire.",
   "teams": [
     {
@@ -19,6 +19,7 @@
         2023,
         2024,
         2025,
+        2026,
         2026
       ],
       "ftcscoutUrl": "https://ftcscout.org/teams/22331",
@@ -853,15 +854,46 @@
               "city": "Westfield",
               "state": "IN",
               "country": "USA",
-              "started": false,
-              "finished": false,
-              "qualRank": null,
-              "qualMatchesPlayed": null,
-              "qualRecord": null,
-              "opr": null,
-              "npOpr": null,
-              "playoff": null,
-              "awards": [],
+              "started": true,
+              "finished": true,
+              "qualRank": 8,
+              "qualMatchesPlayed": 5,
+              "qualRecord": {
+                "wins": 3,
+                "losses": 2,
+                "ties": 0
+              },
+              "opr": 43.0,
+              "npOpr": 39.66,
+              "playoff": {
+                "allianceRole": "Captain",
+                "allianceColorLastMatch": "Blue",
+                "levels": [
+                  "DoubleElim"
+                ],
+                "matchesPlayed": 4,
+                "wins": 4,
+                "losses": 0,
+                "ties": 0
+              },
+              "awards": [
+                {
+                  "type": "Winner",
+                  "name": "Winning Alliance",
+                  "placement": 1,
+                  "displayName": "Winning Alliance (Captain)",
+                  "divisionName": null,
+                  "personName": null
+                },
+                {
+                  "type": "Connect",
+                  "name": "Connect Award",
+                  "placement": 1,
+                  "displayName": "Connect Award – 1st Place",
+                  "divisionName": null,
+                  "personName": null
+                }
+              ],
               "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
             },
             {
@@ -889,32 +921,32 @@
             }
           ],
           "totals": {
-            "events": 0,
-            "eventEntries": 0,
-            "wins": 0,
-            "losses": 0,
+            "events": 1,
+            "eventEntries": 1,
+            "wins": 3,
+            "losses": 2,
             "ties": 0,
-            "playoffWins": 0,
+            "playoffWins": 4,
             "playoffLosses": 0,
             "playoffTies": 0,
-            "awards": 0,
-            "bestOpr": null,
-            "bestNpOpr": null,
-            "quickStatsNpOpr": null,
-            "quickStatsNpOprRank": null,
-            "quickStatsTeamCount": null
+            "awards": 2,
+            "bestOpr": 43.0,
+            "bestNpOpr": 39.66,
+            "quickStatsNpOpr": 39.66,
+            "quickStatsNpOprRank": 1059,
+            "quickStatsTeamCount": 5188
           }
         }
       ],
       "allTime": {
-        "seasonsWithEvents": 4,
-        "totalEvents": 17,
-        "totalEventEntries": 18,
-        "wins": 43,
-        "losses": 47,
+        "seasonsWithEvents": 5,
+        "totalEvents": 18,
+        "totalEventEntries": 19,
+        "wins": 46,
+        "losses": 49,
         "ties": 0,
-        "totalAwards": 16,
-        "eventWins": 2,
+        "totalAwards": 18,
+        "eventWins": 3,
         "divisionWins": 1,
         "inspireAwards": 0,
         "awards": [
@@ -1109,20 +1141,34 @@
             "displayName": "Division Winning Alliance (Second Pick)",
             "divisionName": "Croft",
             "personName": null
+          },
+          {
+            "season": 2026,
+            "eventCode": "USINWEQ2",
+            "eventName": "Westfield 2 QT",
+            "divisionOf": null,
+            "type": "Winner",
+            "name": "Winning Alliance",
+            "placement": 1,
+            "displayName": "Winning Alliance (Captain)",
+            "divisionName": null,
+            "personName": null
+          },
+          {
+            "season": 2026,
+            "eventCode": "USINWEQ2",
+            "eventName": "Westfield 2 QT",
+            "divisionOf": null,
+            "type": "Connect",
+            "name": "Connect Award",
+            "placement": 1,
+            "displayName": "Connect Award – 1st Place",
+            "divisionName": null,
+            "personName": null
           }
         ]
       },
       "upcoming": [
-        {
-          "eventCode": "USINWEQ2",
-          "name": "Westfield 2 QT",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-06",
-          "type": "Qualifier",
-          "city": "Westfield",
-          "state": "IN",
-          "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
-        },
         {
           "eventCode": "USINMIQ",
           "name": "Mishawaka QT",
@@ -1480,6 +1526,7 @@
       "rookieYear": 2026,
       "website": "https://refineryrobotics.org/teams/ftc36124/",
       "activeSeasons": [
+        2026,
         2026
       ],
       "ftcscoutUrl": "https://ftcscout.org/teams/36124",
@@ -1501,15 +1548,28 @@
               "city": "Westfield",
               "state": "IN",
               "country": "USA",
-              "started": false,
-              "finished": false,
-              "qualRank": null,
-              "qualMatchesPlayed": null,
-              "qualRecord": null,
-              "opr": null,
-              "npOpr": null,
+              "started": true,
+              "finished": true,
+              "qualRank": 13,
+              "qualMatchesPlayed": 5,
+              "qualRecord": {
+                "wins": 4,
+                "losses": 1,
+                "ties": 0
+              },
+              "opr": 40.37,
+              "npOpr": 35.32,
               "playoff": null,
-              "awards": [],
+              "awards": [
+                {
+                  "type": "Think",
+                  "name": "Think Award",
+                  "placement": 1,
+                  "displayName": "Think Award – 1st Place",
+                  "divisionName": null,
+                  "personName": null
+                }
+              ],
               "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
             },
             {
@@ -1537,47 +1597,50 @@
             }
           ],
           "totals": {
-            "events": 0,
-            "eventEntries": 0,
-            "wins": 0,
-            "losses": 0,
+            "events": 1,
+            "eventEntries": 1,
+            "wins": 4,
+            "losses": 1,
             "ties": 0,
             "playoffWins": 0,
             "playoffLosses": 0,
             "playoffTies": 0,
-            "awards": 0,
-            "bestOpr": null,
-            "bestNpOpr": null,
-            "quickStatsNpOpr": null,
-            "quickStatsNpOprRank": null,
-            "quickStatsTeamCount": null
+            "awards": 1,
+            "bestOpr": 40.37,
+            "bestNpOpr": 35.32,
+            "quickStatsNpOpr": 35.32,
+            "quickStatsNpOprRank": 1333,
+            "quickStatsTeamCount": 5188
           }
         }
       ],
       "allTime": {
-        "seasonsWithEvents": 0,
-        "totalEvents": 0,
-        "totalEventEntries": 0,
-        "wins": 0,
-        "losses": 0,
+        "seasonsWithEvents": 1,
+        "totalEvents": 1,
+        "totalEventEntries": 1,
+        "wins": 4,
+        "losses": 1,
         "ties": 0,
-        "totalAwards": 0,
+        "totalAwards": 1,
         "eventWins": 0,
         "divisionWins": 0,
         "inspireAwards": 0,
-        "awards": []
+        "awards": [
+          {
+            "season": 2026,
+            "eventCode": "USINWEQ2",
+            "eventName": "Westfield 2 QT",
+            "divisionOf": null,
+            "type": "Think",
+            "name": "Think Award",
+            "placement": 1,
+            "displayName": "Think Award – 1st Place",
+            "divisionName": null,
+            "personName": null
+          }
+        ]
       },
       "upcoming": [
-        {
-          "eventCode": "USINWEQ2",
-          "name": "Westfield 2 QT",
-          "startDate": "2026-12-06",
-          "endDate": "2026-12-06",
-          "type": "Qualifier",
-          "city": "Westfield",
-          "state": "IN",
-          "eventUrl": "https://ftcscout.org/events/2026/USINWEQ2"
-        },
         {
           "eventCode": "USINSHQ",
           "name": "Shoals QT",
